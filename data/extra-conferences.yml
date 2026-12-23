@@ -1,0 +1,88 @@
+# Conferences added by hand, for departments the automatic lists don't cover.
+# Copy an entry, change it, and set `checked` to the day you read the dates on the
+# conference's own website. Department codes are in src/lib/departments.ts.
+- short: IIPESS 2027
+  name: International Conference on Intelligent Power, Energy and Sustainable Systems
+  link: https://www.iipess.org/
+  start: 2027-03-26
+  end: 2027-03-28
+  place: NIT Jalandhar, Punjab, India
+  departments: [eee]
+  deadlines: [{ label: Paper, date: 2026-12-31 }]
+  note: Technically co-sponsored by the IEEE Industrial Electronics Society.
+  checked: 2026-12-23
+- short: ICSEMT 2027
+  name: International Conference on Sustainable Energy, Materials and Techniques
+  link: https://v1.nitj.ac.in/icsemt_2027/
+  start: 2027-05-28
+  end: 2027-05-30
+  place: NIT Jalandhar, Punjab, India
+  departments: [mech]
+  deadlines: [{ label: Abstract, date: 2027-03-05 }, { label: Paper, date: 2027-04-10 }]
+  note: Organised by the Department of Mechanical Engineering. Proceedings with IOP Publishing.
+  checked: 2026-12-23
+- short: IMECE 2027
+  name: ASME International Mechanical Engineering Congress and Exposition
+  link: https://event.asme.org/IMECE
+  start: 2027-10-31
+  end: 2027-11-04
+  place: Orlando, Florida, USA
+  departments: [mech]
+  deadlines: [{ label: Abstract, date: 2027-03-02 }, { label: Paper, date: 2027-04-27 }]
+  checked: 2026-12-23
+- short: IDETC-CIE 2027
+  name: ASME International Design Engineering Technical Conferences and Computers and Information in Engineering Conference
+  link: https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-2027-Call-for-Papers.pdf
+  start: null
+  end: null
+  dateText: August 2027
+  place: Not stated in the call for papers
+  departments: [mech]
+  deadlines: [{ label: Paper, date: 2027-02-22 }, { label: Presentation only, date: 2027-03-22 }]
+  checked: 2026-12-23
+- short: EMI 2027
+  name: ASCE Engineering Mechanics Institute Conference
+  link: https://www.emi-conference.org/
+  start: 2027-06-07
+  end: 2027-06-10
+  place: Orlando, Florida, USA
+  departments: [civil, mech]
+  deadlines: [{ label: Abstract, date: 2026-12-31 }]
+  checked: 2026-12-23
+- short: ISEC 2027
+  name: International Structural Engineering and Construction Conference
+  link: https://www.isec-society.org/ISEC_2027/callforpapers.php
+  start: 2027-10-04
+  end: 2027-10-08
+  place: Pomona, California, USA
+  departments: [civil]
+  deadlines: []
+  note: The site lists abstract submission as ongoing, with no closing date.
+  checked: 2026-12-23
+- short: PEDS 2027
+  name: IEEE International Conference on Power Electronic Devices and Systems
+  link: https://peds-ieee.org/
+  start: 2027-08-25
+  end: 2027-08-27
+  place: Singapore
+  departments: [eee, ece]
+  deadlines: [{ label: Paper, date: 2027-03-31 }, { label: Late news, date: 2027-05-01 }]
+  checked: 2026-12-23
+- short: SDEMPED 2027
+  name: IEEE International Symposium on Diagnostics for Electrical Machines, Power Electronics and Drives
+  link: https://ieee-sdemped.org/
+  start: 2027-08-24
+  end: 2027-08-27
+  place: Tallinn, Estonia
+  departments: [eee]
+  deadlines: [{ label: Paper, date: 2027-02-15 }]
+  checked: 2026-12-23
+- short: AOM 2027
+  name: Academy of Management Annual Meeting
+  link: https://www.aom.org/events/annual-meeting/submitting/call-for-submissions/
+  start: 2027-07-30
+  end: 2027-08-03
+  place: Vienna, Austria
+  departments: [mba]
+  deadlines: [{ label: Paper, date: 2027-01-12 }]
+  checked: 2026-12-23

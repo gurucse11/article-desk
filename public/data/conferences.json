@@ -1,0 +1,7935 @@
+{
+ "updated": "2026-12-23",
+ "conferences": [
+  {
+   "id": "ccf-ispa26",
+   "short": "ISPA 2026",
+   "name": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
+   "link": "https://ieee-ai-for-science.org/2026/ispa/",
+   "start": "2026-12-27",
+   "end": "2026-12-30",
+   "dateText": "December 27-30, 2026",
+   "place": "Kuala Lumpur, Malaysia",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-09-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-hicss27",
+   "short": "HICSS 2027",
+   "name": "Hawaii International Conference on System Sciences",
+   "link": "https://hicss.hawaii.edu/",
+   "start": "2027-01-05",
+   "end": "2027-01-08",
+   "dateText": "January 5-8, 2027",
+   "place": "Big Island, Hawaii, USA",
+   "departments": [
+    "cse",
+    "it",
+    "mba",
+    "eee"
+   ],
+   "rank": "CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Paper Submission Deadline)",
+     "date": "2026-06-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mmm27",
+   "short": "MMM 2027",
+   "name": "International Conference on Multimedia Modeling",
+   "link": "https://www.mmm2027.net/",
+   "start": "2027-01-05",
+   "end": "2027-01-08",
+   "dateText": "January 5-8, 2027",
+   "place": "Siem Reap, Cambodia",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Regular papers; extended deadline)",
+     "date": "2026-08-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-wacv27",
+   "short": "WACV 2027",
+   "name": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "link": "https://wacv.thecvf.com/",
+   "start": "2027-01-06",
+   "end": "2027-01-08",
+   "dateText": "Jan 6 - 8, 2027",
+   "place": "Disney Springs, Buena Vista, FL, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (First round)",
+     "date": "2026-06-19"
+    },
+    {
+     "label": "Paper (First round)",
+     "date": "2026-06-26"
+    },
+    {
+     "label": "Abstract (Second round)",
+     "date": "2026-08-21"
+    },
+    {
+     "label": "Paper (Second round)",
+     "date": "2026-08-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ifip119'27",
+   "short": "IFIP WG 11.9 2027",
+   "name": "IFIP WG 11.9 International Conference on Digital Forensics",
+   "link": "https://www.ifip119.org/Conferences/",
+   "start": "2027-01-07",
+   "end": "2027-01-08",
+   "dateText": "January 7 - 8, 2027",
+   "place": "New Delhi, India",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (Submission Deadline)",
+     "date": "2026-10-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-group27",
+   "short": "GROUP 2027",
+   "name": "ACM International Conference on Supporting Group Work",
+   "link": "https://group.acm.org/conferences/group27/",
+   "start": "2027-01-10",
+   "end": "2027-01-13",
+   "dateText": "January 10-13, 2027",
+   "place": "St Simons Island, Georgia, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Full Paper First Wave Submissions)",
+     "date": "2025-07-08"
+    },
+    {
+     "label": "Paper (Full Paper First Wave Submissions)",
+     "date": "2025-07-15"
+    },
+    {
+     "label": "Abstract (Full Paper Second Wave Submissions (extended))",
+     "date": "2026-03-24"
+    },
+    {
+     "label": "Paper (Full Paper Second Wave Submissions (extended))",
+     "date": "2026-03-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-vmcai27",
+   "short": "VMCAI 2027",
+   "name": "International Conference on Verification, Model Checking, and Abstract Interpretation",
+   "link": "https://conf.researchr.org/home/VMCAI-2027",
+   "start": "2027-01-11",
+   "end": "2027-01-12",
+   "dateText": "January 11-12, 2027",
+   "place": "Mexico City, Mexico",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Paper Registration)",
+     "date": "2026-09-23"
+    },
+    {
+     "label": "Paper (Paper Submission)",
+     "date": "2026-09-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pepm27",
+   "short": "PEPM 2027",
+   "name": "ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation",
+   "link": "https://popl27.sigplan.org/home/pepm-2027",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "dateText": "January 12, 2027",
+   "place": "Mexico City, Mexico",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-23"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-popl27",
+   "short": "POPL 2027",
+   "name": "ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages",
+   "link": "https://popl27.sigplan.org/",
+   "start": "2027-01-13",
+   "end": "2027-01-15",
+   "dateText": "January 13-15, 2027",
+   "place": "Mexico City",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Submission Deadline)",
+     "date": "2026-07-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-hipeac27",
+   "short": "HiPEAC 2027",
+   "name": "International Conference on High Performance and Embedded Architectures and Compilers",
+   "link": "https://www.hipeac.net/2027/glasgow/#/call-for-papers/",
+   "start": "2027-01-18",
+   "end": "2027-01-20",
+   "dateText": "January 18-20, 2027",
+   "place": "Glasgow, Scotland, UK",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-06-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cidr27",
+   "short": "CIDR 2027",
+   "name": "International Conference on Innovative Data Systems Research",
+   "link": "https://www.cidrdb.org/cidr2027/",
+   "start": "2027-01-24",
+   "end": "2027-01-27",
+   "dateText": "January 24-27, 2027",
+   "place": "Amsterdam, The Netherlands",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-08-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-soda27",
+   "short": "SODA 2027",
+   "name": "ACM-SIAM Symposium on Discrete Algorithms",
+   "link": "https://www.siam.org/conferences-events/siam-conferences/soda27/",
+   "start": "2027-01-24",
+   "end": "2027-01-27",
+   "dateText": "January 24-27, 2027",
+   "place": "Philadelphia, Pennsylvania, USA",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-07-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-aspdac27",
+   "short": "ASP-DAC 2027",
+   "name": "Asia and South Pacific Design Automation Conference",
+   "link": "https://www.aspdac.com/aspdac2027/",
+   "start": "2027-01-25",
+   "end": "2027-01-28",
+   "dateText": "Jan 25-28, 2027",
+   "place": "Hitotsubashi Hall, Tokyo, Japan",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-07-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-tpec27",
+   "short": "TPEC 2027",
+   "name": "IEEE Texas Power and Energy Conference",
+   "link": "https://tpec.engr.tamu.edu/",
+   "start": "2027-02-07",
+   "end": "2027-02-09",
+   "dateText": "February 7-9, 2027",
+   "place": "College Station, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Full paper (first period)",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Full paper (second period)",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "Full paper (third period)",
+     "date": "2026-11-15"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-fc27",
+   "short": "FC 2027",
+   "name": "Financial Cryptography and Data Security",
+   "link": "https://fc27.ifca.ai/",
+   "start": "2027-02-08",
+   "end": "2027-02-12",
+   "dateText": "February 8-12, 2027",
+   "place": "Barbados",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Submission deadline)",
+     "date": "2026-09-24"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iui27",
+   "short": "IUI 2027",
+   "name": "ACM Conference on Intelligent User Interfaces",
+   "link": "https://iui.hosting.acm.org/2027/",
+   "start": "2027-02-08",
+   "end": "2027-02-11",
+   "dateText": "February 8-11, 2027",
+   "place": "Helsinki, Finland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-08-13"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-08-20"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-aaai27",
+   "short": "AAAI 2027",
+   "name": "AAAI Conference on Artificial Intelligence",
+   "link": "https://aaai.org/conference/aaai/aaai-27/",
+   "start": "2027-02-16",
+   "end": "2027-02-23",
+   "dateText": "February 16-23, 2027",
+   "place": "Montréal, Québec, Canada",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-07-21"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-wsdm27",
+   "short": "WSDM 2027",
+   "name": "International Conference on Web Search and Data Mining",
+   "link": "https://wsdm-conference.org/2027/",
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "dateText": "February 16 - 18, 2027",
+   "place": "Cordis, Hong Kong SAR, China",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Full Paper)",
+     "date": "2026-08-17"
+    },
+    {
+     "label": "Paper (Full Paper)",
+     "date": "2026-08-24"
+    },
+    {
+     "label": "Paper (Short Paper)",
+     "date": "2026-11-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigcse27",
+   "short": "SIGCSE 2027",
+   "name": "Technical Symposium on Computer Science Education Conference",
+   "link": "https://2027.sigcse-ts.acm.org/",
+   "start": "2027-02-17",
+   "end": "2027-02-20",
+   "dateText": "February 17-20, 2027",
+   "place": "Sacramento, California, USA",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "rank": "CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-06-26"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-03"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fast27",
+   "short": "FAST 2027",
+   "name": "USENIX Conference on File and Storage Technologies",
+   "link": "https://www.usenix.org/conference/fast27",
+   "start": "2027-02-23",
+   "end": "2027-02-25",
+   "dateText": "FEBRUARY 23-25, 2027",
+   "place": "Renton, WA, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Spring deadline)",
+     "date": "2026-03-17"
+    },
+    {
+     "label": "Paper (Fall deadline)",
+     "date": "2026-09-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-vr27",
+   "short": "IEEE VR 2027",
+   "name": "IEEE Virtual Reality",
+   "link": "https://ieeevr.org/2027/",
+   "start": "2027-02-27",
+   "end": "2027-03-03",
+   "dateText": "February 27 - March 3, 2027",
+   "place": "Melbourne, Australia",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-08-24"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-08-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pkc27",
+   "short": "PKC 2027",
+   "name": "International Conference on Practice and Theory of Public-Key Cryptography",
+   "link": "https://pkc.iacr.org/2027/",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "dateText": "March 1-4, 2027",
+   "place": "Taipei, Taiwan",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-08-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-apec27",
+   "short": "APEC 2027",
+   "name": "IEEE Applied Power Electronics Conference and Exposition",
+   "link": "https://apec-conf.org/",
+   "start": "2027-03-07",
+   "end": "2027-03-11",
+   "dateText": "March 7-11, 2027",
+   "place": "New Orleans, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Technical session digest submission",
+     "date": "2026-08-21"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-chiir27",
+   "short": "CHIIR 2027",
+   "name": "ACM SIGIR Conference on Human Information Interaction and Retrieval",
+   "link": "https://chiir2027.github.io/",
+   "start": "2027-03-07",
+   "end": "2027-03-11",
+   "dateText": "March 7-11, 2027",
+   "place": "Berlin, Germany",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-08"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-gtd-latam27",
+   "short": "GT&D Latin America 2027",
+   "name": "IEEE PES Generation, Transmission and Distribution Conference and Exposition Latin America",
+   "link": "https://gtdla27.ieee.org.co/",
+   "start": "2027-03-08",
+   "end": "2027-03-10",
+   "dateText": "March 8-10, 2027",
+   "place": "Medellín, Colombia",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper submission",
+     "date": "2026-11-22"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-percom27",
+   "short": "PerCom 2027",
+   "name": "IEEE International Conference on Pervasive Computing and Communications",
+   "link": "https://percom.org/",
+   "start": "2027-03-08",
+   "end": "2027-03-12",
+   "dateText": "March 8-12, 2027",
+   "place": "Goa, India",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Extended deadlines)",
+     "date": "2026-09-11"
+    },
+    {
+     "label": "Paper (Extended deadlines)",
+     "date": "2026-09-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-alt2027",
+   "short": "ALT 2027",
+   "name": "International Conference on Algorithmic Learning Theory",
+   "link": "https://algorithmiclearningtheory.org/alt2027/",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "dateText": "March 9-12, 2027",
+   "place": "Leiden, Netherlands",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eacl27",
+   "short": "EACL 2027",
+   "name": "The Annual Conference of the European Chapter of the Association for Computational Linguistics",
+   "link": "https://2027.eacl.org/",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "dateText": "March 10-12, 2027",
+   "place": "Athens, Greece",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (ARR Submission)",
+     "date": "2026-08-03"
+    },
+    {
+     "label": "Paper (EACL commitment after ARR meta-reviews; reviewed papers only)",
+     "date": "2026-10-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-saner2027",
+   "short": "SANER 2027",
+   "name": "IEEE International Conference on Software Analysis, Evolution and Reengineering",
+   "link": "https://conf.researchr.org/home/saner-2027",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "dateText": "March 10-12, 2027",
+   "place": "Richmond, Virginia, United States",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research Track Paper submission deadline)",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "Paper (Research Track Paper submission deadline)",
+     "date": "2026-09-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fpga2027",
+   "short": "FPGA 2027",
+   "name": "ACM/SIGDA International Symposium on Field-Programmable Gate Arrays",
+   "link": "https://www.isfpga.org/",
+   "start": "2027-03-14",
+   "end": "2027-03-16",
+   "dateText": "March 14 - March 16, 2027",
+   "place": "Monterey, California, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-icit27",
+   "short": "ICIT 2027",
+   "name": "IEEE International Conference on Industrial Technology",
+   "link": "https://icit2027.ieee-ies.org/",
+   "start": "2027-03-17",
+   "end": "2027-03-19",
+   "dateText": "March 17-19, 2027",
+   "place": "Florianópolis, Brazil",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Regular paper submission (extended, hard deadline)",
+     "date": "2026-10-27"
+    },
+    {
+     "label": "Work-in-progress paper submission (extended, hard deadline)",
+     "date": "2026-11-03"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-cc27",
+   "short": "CC 2027",
+   "name": "International Conference on Compiler Construction",
+   "link": "https://conf.researchr.org/home/CC-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-21",
+   "dateText": "March 20-21, 2027",
+   "place": "Salt Lake City, Utah, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Optional abstract registration: December 1, 2026 (AoE))",
+     "date": "2026-12-03"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-hpca27",
+   "short": "HPCA 2027",
+   "name": "IEEE International Symposium on High-Performance Computer Architecture",
+   "link": "https://conf.researchr.org/home/hpca-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-24",
+   "dateText": "March 20-24, 2027",
+   "place": "Salt Lake City, Utah",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-07-24"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cgo2027",
+   "short": "IEEE/ACM CGO 2027",
+   "name": "The International Symposium on Code Generation and Optimization",
+   "link": "https://conf.researchr.org/home/cgo-2027",
+   "start": "2027-03-20",
+   "end": "2027-03-24",
+   "dateText": "March 20-24, 2027",
+   "place": "Salt Lake City, Utah, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (First Submission)",
+     "date": "2026-06-11"
+    },
+    {
+     "label": "Paper (Second Submission)",
+     "date": "2026-09-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ppopp27",
+   "short": "PPoPP 2027",
+   "name": "ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming",
+   "link": "https://ppopp27.sigplan.org/",
+   "start": "2027-03-20",
+   "end": "2027-03-24",
+   "dateText": "Mar 20-24, 2027",
+   "place": "Salt Lake City, Utah, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-08-03"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-date2027",
+   "short": "DATE 2027",
+   "name": "Design, Automation & Test in Europe",
+   "link": "https://www.date-conference.com/call-for-papers",
+   "start": "2027-03-22",
+   "end": "2027-03-24",
+   "dateText": "March 22-24, 2027",
+   "place": "Dresden, Germany",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-13"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-20"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ecir27",
+   "short": "ECIR 2027",
+   "name": "European Conference on Information Retrieval",
+   "link": "https://ecir2027.co.uk/",
+   "start": "2027-03-22",
+   "end": "2027-03-24",
+   "dateText": "March 22-24, 2027",
+   "place": "Southampton, UK",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-22"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-06"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ndss27",
+   "short": "NDSS 2027",
+   "name": "Network and Distributed System Security (NDSS) Symposium",
+   "link": "https://www.ndss-symposium.org/ndss2027/",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "dateText": "March 22 - March 26, 2027",
+   "place": "Seoul, Republic of Korea",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Summer; author rebuttal date tentative; decision is final major-revision notification)",
+     "date": "2026-05-06"
+    },
+    {
+     "label": "Paper (Fall; decision is final major-revision notification)",
+     "date": "2026-08-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cpal27",
+   "short": "CPAL 2027",
+   "name": "The Conference on Parsimony and Learning",
+   "link": "https://cpal.cc/",
+   "start": "2027-03-23",
+   "end": "2027-03-26",
+   "dateText": "March 23-26, 2027",
+   "place": "Tokyo, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-dcc2027",
+   "short": "DCC 2027",
+   "name": "Data Compression Conference",
+   "link": "https://datacompressionconference.org/",
+   "start": "2027-03-23",
+   "end": "2027-03-26",
+   "dateText": "March 23-26, 2027",
+   "place": "Snowbird, Utah, United States",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-iipess-2027",
+   "dateText": "",
+   "short": "IIPESS 2027",
+   "name": "International Conference on Intelligent Power, Energy and Sustainable Systems",
+   "link": "https://www.iipess.org/",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "place": "NIT Jalandhar, Punjab, India",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-31"
+    }
+   ],
+   "note": "Technically co-sponsored by the IEEE Industrial Electronics Society.",
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://www.iipess.org/"
+  },
+  {
+   "id": "ccf-dfrws27",
+   "short": "DFRWS 2027",
+   "name": "Digital Forensic Research Workshop",
+   "link": "https://dfrws.org/conferences/dfceurope2027/",
+   "start": "2027-03-30",
+   "end": "2027-04-02",
+   "dateText": "March 30 - April 2, 2027",
+   "place": "Edinburgh, Scotland",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract (Extended deadlines)",
+     "date": "2026-10-02"
+    },
+    {
+     "label": "Paper (Extended deadlines)",
+     "date": "2026-10-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ispd27",
+   "short": "ISPD 2027",
+   "name": "International Symposium on Physical Design",
+   "link": "https://ispd.cc/ispd2027/",
+   "start": "2027-03-30",
+   "end": "2027-04-02",
+   "dateText": "March 30 - April 2, 2027",
+   "place": "Taipei, Taiwan",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-21"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mmsys27",
+   "short": "MMSys 2027",
+   "name": "ACM International Conference on Multimedia Systems",
+   "link": "https://2027.acmmmsys.org",
+   "start": "2027-03-30",
+   "end": "2027-04-02",
+   "dateText": "March 30 - April 2, 2027",
+   "place": "Ghent, Belgium",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research Track - First Round (extended))",
+     "date": "2026-09-17"
+    },
+    {
+     "label": "Paper (Research Track - First Round (extended))",
+     "date": "2026-09-17"
+    },
+    {
+     "label": "Abstract (Research Track - Second Round)",
+     "date": "2026-11-19"
+    },
+    {
+     "label": "Paper (Research Track - Second Round)",
+     "date": "2026-11-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eurogp27",
+   "short": "EuroGP 2027",
+   "name": "European Conference on Genetic Programming",
+   "link": "https://www.evostar.org/2027/eurogp/",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "dateText": "March 31-April 2, 2027",
+   "place": "Mainz, Germany (hybrid)",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-11-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-evoapps27",
+   "short": "EvoApplications 2027",
+   "name": "International Conference on the Applications of Evolutionary Computation",
+   "link": "https://www.evostar.org/2027/evoapps/",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "dateText": "March 31-April 2, 2027",
+   "place": "Mainz, Germany (hybrid)",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-11-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-evocop27",
+   "short": "EvoCOP 2027",
+   "name": "European Conference on Evolutionary Computation in Combinatorial Optimisation",
+   "link": "https://www.evostar.org/2027/evocop/",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "dateText": "March 31-April 2, 2027",
+   "place": "Mainz, Germany (hybrid)",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-11-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-evomusart27",
+   "short": "EvoMUSART 2027",
+   "name": "International Conference on Artificial Intelligence in Music, Sound, Art and Design",
+   "link": "https://www.evostar.org/2027/evomusart/",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "dateText": "March 31-April 2, 2027",
+   "place": "Mainz, Germany (hybrid)",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-11-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-nossdav27",
+   "short": "NOSSDAV 2027",
+   "name": "International Workshop on Network and Operating System Support for Digital Audio and Video",
+   "link": "https://nossdav.org/2027/",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "dateText": "April 2, 2027",
+   "place": "Ghent, Belgium",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ct-rsa27",
+   "short": "CT-RSA 2027",
+   "name": "Cryptographer's Track at RSA Conference",
+   "link": "https://www.esat.kuleuven.be/cosic/events/ct-rsa-2027/",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "dateText": "April 5-8, 2027",
+   "place": "San Francisco, California, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Paper submission deadline)",
+     "date": "2026-10-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-wcnc27",
+   "short": "WCNC 2027",
+   "name": "IEEE Wireless Communications and Networking Conference",
+   "link": "https://wcnc2027.ieee-wcnc.org/",
+   "start": "2027-04-05",
+   "end": "2027-04-08",
+   "dateText": "April 5-8, 2027",
+   "place": "Panama City, Panama",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Technical papers; official IEEE ComSoc calendar date. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.)",
+     "date": "2026-09-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-3dv2027",
+   "short": "3DV 2027",
+   "name": "International Conference on 3D Vision",
+   "link": "https://3dvconf.github.io/2027/",
+   "start": "2027-04-06",
+   "end": "2027-04-09",
+   "dateText": "April 6-9, 2027",
+   "place": "Thessaloniki, Greece",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract (Regular-paper abstract registration and paper submission are both due Aug 28.)",
+     "date": "2026-08-28"
+    },
+    {
+     "label": "Paper (Regular-paper abstract registration and paper submission are both due Aug 28.)",
+     "date": "2026-08-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-edbt27",
+   "short": "EDBT 2027",
+   "name": "International Conference on Extending Database Technology",
+   "link": "https://edbticdt2027.github.io/",
+   "start": "2027-04-06",
+   "end": "2027-04-09",
+   "dateText": "April 6-9, 2027",
+   "place": "Lille, France",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Official February cutoff is 17:00 PST (UTC-8), represented as the equivalent 13:00 AoE.)",
+     "date": "2026-02-04"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-06-10"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icdt27",
+   "short": "ICDT 2027",
+   "name": "International Conference on Database Theory",
+   "link": "https://edbticdt2027.github.io/",
+   "start": "2027-04-06",
+   "end": "2027-04-09",
+   "dateText": "April 6-9, 2027",
+   "place": "Lille, France",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-03-03"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-03-10"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-09-03"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-blocksys2027",
+   "short": "BlockSys 2027",
+   "name": "International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems",
+   "link": "https://blocksys.info/2027/",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "dateText": "April 9-11, 2027",
+   "place": "Foshan, China",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (Round 1 Submission Deadline)",
+     "date": "2026-11-30"
+    },
+    {
+     "label": "Paper (Round 2 Submission Deadline)",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cvm27",
+   "short": "CVM 2027",
+   "name": "The international conference on Computational Visual Media",
+   "link": "http://iccvm.org/2027/",
+   "start": "2027-04-09",
+   "end": "2027-04-11",
+   "dateText": "April 9-11, 2027",
+   "place": "Nanyang Technological University, Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-26"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-etaps27",
+   "short": "ETAPS 2027",
+   "name": "European Joint Conferences on Theory and Practice of Software",
+   "link": "https://etaps.org/2027",
+   "start": "2027-04-10",
+   "end": "2027-04-15",
+   "dateText": "April 10-15, 2027",
+   "place": "Copenhagen, Denmark",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Paper (ESOP round 1)",
+     "date": "2026-05-28"
+    },
+    {
+     "label": "Paper (ESOP round 2, FoSSaCS, TACAS, iFS)",
+     "date": "2026-10-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-asplos27",
+   "short": "ASPLOS 2027",
+   "name": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "link": "https://www.asplos-conference.org/asplos2027/cfp/",
+   "start": "2027-04-11",
+   "end": "2027-04-15",
+   "dateText": "April 11-15, 2027",
+   "place": "Heraklion, Crete, Greece",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (April Cycle Submission Deadline)",
+     "date": "2026-04-15"
+    },
+    {
+     "label": "Paper (September Cycle Submission Deadline)",
+     "date": "2026-09-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eurocrypt27",
+   "short": "EUROCRYPT 2027",
+   "name": "European Cryptology Conference",
+   "link": "https://eurocrypt.iacr.org/2027/",
+   "start": "2027-04-11",
+   "end": "2027-04-15",
+   "dateText": "April 11-15, 2027",
+   "place": "Eindhoven, Netherlands",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-09-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-refsq27",
+   "short": "REFSQ 2027",
+   "name": "Requirements Engineering: Foundation for Software Quality",
+   "link": "https://2027.refsq.org/",
+   "start": "2027-04-12",
+   "end": "2027-04-15",
+   "dateText": "April 12-15, 2027",
+   "place": "Basel, Switzerland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Regular research papers; abstract submission is optional)",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "Paper (Regular research papers; abstract submission is optional)",
+     "date": "2026-11-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-dpsp-europe27",
+   "short": "DPSP 2027",
+   "name": "IET International Conference on Developments in Power System Protection",
+   "link": "https://dpsp.theiet.org/2027-europe",
+   "start": "2027-04-14",
+   "end": "2027-04-16",
+   "dateText": "April 14-16, 2027",
+   "place": "Munich, Germany",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Full paper submission (extended)",
+     "date": "2026-11-27"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-cvc27",
+   "short": "CVC 2027",
+   "name": "Computer Vision Conference",
+   "link": "https://saiconference.com/CVC",
+   "start": "2027-04-15",
+   "end": "2027-04-16",
+   "dateText": "April 15-16, 2027",
+   "place": "Amsterdam, Netherlands",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Round 1)",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Paper (Round 2)",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "Paper (Late Breaking Round)",
+     "date": "2027-01-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-peci27",
+   "short": "PECI 2027",
+   "name": "IEEE Power and Energy Conference at Illinois",
+   "link": "https://peci.ece.illinois.edu/",
+   "start": "2027-04-15",
+   "end": "2027-04-16",
+   "dateText": "April 15-16, 2027",
+   "place": "Urbana-Champaign, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Digest submission",
+     "date": "2027-01-22"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-eurosys2027",
+   "short": "EuroSys 2027",
+   "name": "European Conference on Computer Systems",
+   "link": "https://2027.eurosys.org/",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "dateText": "April 19-23, 2027",
+   "place": "Rabat, Morocco",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Spring Submission Deadline)",
+     "date": "2026-05-07"
+    },
+    {
+     "label": "Paper (Spring Submission Deadline)",
+     "date": "2026-05-14"
+    },
+    {
+     "label": "Abstract (Fall Submission Deadline)",
+     "date": "2026-09-17"
+    },
+    {
+     "label": "Paper (Fall Submission Deadline)",
+     "date": "2026-09-24"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pacificvis27",
+   "short": "PacificVis 2027",
+   "name": "IEEE Pacific Visualization Symposium",
+   "link": "https://pacificvis2027.github.io/",
+   "start": "2027-04-19",
+   "end": "2027-04-22",
+   "dateText": "April 19-22, 2027",
+   "place": "Busan, South Korea",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Journal track)",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Paper (Journal track)",
+     "date": "2026-09-08"
+    },
+    {
+     "label": "Abstract (Conference track)",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "Paper (Conference track)",
+     "date": "2026-11-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pes-grid-edge27",
+   "short": "PES Grid Edge 2027",
+   "name": "IEEE PES Grid Edge Technologies Conference & Exposition",
+   "link": "https://pes-gridedge.org/",
+   "start": "2027-04-19",
+   "end": "2027-04-22",
+   "dateText": "April 19-22, 2027",
+   "place": "Salt Lake City, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper and panel proposal submission",
+     "date": "2026-07-24"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-esann27",
+   "short": "ESANN 2027",
+   "name": "European Symposium on Artificial Neural Networks, Computational Intelligence and Machine Learning",
+   "link": "https://www.esann.org/",
+   "start": "2027-04-21",
+   "end": "2027-04-23",
+   "dateText": "April 21 - 23, 2027",
+   "place": "Bruges, Belgium and Online",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-11-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icpc27",
+   "short": "ICPC 2027",
+   "name": "IEEE International Conference on Program Comprehension",
+   "link": "https://conf.researchr.org/home/icpc-2027",
+   "start": "2027-04-25",
+   "end": "2027-04-26",
+   "dateText": "April 25-26, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icse27",
+   "short": "ICSE 2027",
+   "name": "International Conference on Software Engineering",
+   "link": "https://conf.researchr.org/home/icse-2027",
+   "start": "2027-04-25",
+   "end": "2027-05-01",
+   "dateText": "April 25-May 01, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Single Submission Cycle Deadline)",
+     "date": "2026-06-23"
+    },
+    {
+     "label": "Paper (Single Submission Cycle Deadline)",
+     "date": "2026-06-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iclr27",
+   "short": "ICLR 2027",
+   "name": "International Conference on Learning Representations",
+   "link": "https://iclr.cc/Conferences/2027",
+   "start": "2027-04-26",
+   "end": "2027-04-28",
+   "dateText": "April 26-28, 2027",
+   "place": "San Francisco, CA, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-18"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icse-chase27",
+   "short": "ICSE-CHASE 2027",
+   "name": "International Conference on Cooperative and Human Aspects of Software Engineering",
+   "link": "https://conf.researchr.org/home/chase-2027",
+   "start": "2027-04-26",
+   "end": "2027-04-27",
+   "dateText": "April 26-27, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-23"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-msr27",
+   "short": "MSR 2027",
+   "name": "International Conference on Mining Software Repositories",
+   "link": "https://2027.msrconf.org/",
+   "start": "2027-04-26",
+   "end": "2027-04-27",
+   "dateText": "April 26-27, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-20"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-23"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cigre-heidelberg27",
+   "short": "CIGRE Symposium 2027",
+   "name": "CIGRE International Symposium",
+   "link": "https://www.cigresymposium2027.de/",
+   "start": "2027-04-27",
+   "end": "2027-04-30",
+   "dateText": "April 27-30, 2027",
+   "place": "Heidelberg, Germany",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Synopsis submission",
+     "date": "2026-11-02"
+    },
+    {
+     "label": "Full paper",
+     "date": "2027-02-07"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-fg27",
+   "short": "FG 2027",
+   "name": "International Conference on Automatic Face and Gesture Recognition",
+   "link": "https://fg2027.ieee-biometrics.org/",
+   "start": "2027-04-27",
+   "end": "2027-04-29",
+   "dateText": "April 27-29, 2027",
+   "place": "Marrakesh, Morocco",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-23"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-aamas27",
+   "short": "AAMAS 2027",
+   "name": "International Conference on Autonomous Agents and Multiagent Systems",
+   "link": "https://warwick.ac.uk/fac/sci/dcs/aamas2027/",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
+   "dateText": "May 3-7, 2027",
+   "place": "Hanoi, Vietnam",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Main track)",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Paper (Main track)",
+     "date": "2026-10-08"
+    },
+    {
+     "label": "Paper (AAAI fast track; eligible AAAI-27 Main Technical Track resubmissions only)",
+     "date": "2026-12-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-aistats27",
+   "short": "AISTATS 2027",
+   "name": "International Conference on Artificial Intelligence and Statistics",
+   "link": "https://virtual.aistats.org/Conferences/2027",
+   "start": "2027-05-03",
+   "end": "2027-05-06",
+   "dateText": "May 3-6, 2027",
+   "place": "Montréal, Canada",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-29"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-06"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-satml27",
+   "short": "SATML 2027",
+   "name": "IEEE Conference on Secure and Trustworthy Machine Learning",
+   "link": "https://satml.org/",
+   "start": "2027-05-04",
+   "end": "2027-05-06",
+   "dateText": "May 4-6, 2027",
+   "place": "Reykjavik, Iceland",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-22"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-29"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-secon27",
+   "short": "SECON 2027",
+   "name": "IEEE International Conference on Sensing, Communication, and Networking",
+   "link": "https://secon2027.ieee-secon.org/",
+   "start": "2027-05-05",
+   "end": "2027-05-07",
+   "dateText": "May 5-7, 2027",
+   "place": "Lisbon, Portugal",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-coling27",
+   "short": "COLING 2027",
+   "name": "International Conference on Computational Linguistics",
+   "link": "https://2027.coling-iccl.org/",
+   "start": "2027-05-06",
+   "end": "2027-05-14",
+   "dateText": "May 9-14 (in-person) and 6-7 (virtual), 2027",
+   "place": "Macau SAR, China / Online",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-12"
+    },
+    {
+     "label": "Paper (Commitment deadline for long research papers reviewed by ARR)",
+     "date": "2026-12-23"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ispass27",
+   "short": "ISPASS 2027",
+   "name": "International Symposium on Performance Analysis of Systems and Software",
+   "link": "https://ispass.org/2027/",
+   "start": "2027-05-09",
+   "end": "2027-05-11",
+   "dateText": "May 9-11, 2027",
+   "place": "New York City, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-chi27",
+   "short": "CHI 2027",
+   "name": "ACM Conference on Human Factors in Computing Systems",
+   "link": "https://chi2027.acm.org/",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "dateText": "May 10 - 14, 2027",
+   "place": "David L. Lawrence Convention Center, Pittsburgh, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-09-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eg27",
+   "short": "Eurographics 2027",
+   "name": "Eurographics",
+   "link": "https://eg2027.isti.cnr.it/",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "dateText": "May 10-14, 2027",
+   "place": "Lucca, Italy",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-09-26"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fccm27",
+   "short": "FCCM 2027",
+   "name": "IEEE Symposium on Field-Programmable Custom Computing Machines",
+   "link": "https://www.fccm.org/",
+   "start": "2027-05-10",
+   "end": "2027-05-11",
+   "dateText": "May 10-11, 2027",
+   "place": "Provo, Utah, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-10"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-noms27",
+   "short": "NOMS 2027",
+   "name": "IEEE/IFIP Network Operations and Management Symposium",
+   "link": "https://noms2027.ieee-noms.org/",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "dateText": "May 10-14, 2027",
+   "place": "Montreal, Canada",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-11-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-www27",
+   "short": "WWW 2027",
+   "name": "International World Wide Web Conferences",
+   "link": "https://www2027.thewebconf.org/",
+   "start": "2027-05-10",
+   "end": "2027-05-14",
+   "dateText": "May 10 - 14, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-18"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-nsdi27",
+   "short": "NSDI 2027",
+   "name": "USENIX Symposium on Networked Systems Design and Implementation",
+   "link": "https://www.usenix.org/conference/nsdi27",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "dateText": "May 11-13, 2027",
+   "place": "Providence, RI, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-04-16"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-04-23"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-09-10"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pcim-europe27",
+   "short": "PCIM Europe 2027",
+   "name": "International Exhibition and Conference for Power Electronics, Intelligent Motion, Renewable Energy and Energy Management",
+   "link": "https://pcim.mesago.com/nuernberg/en.html",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "dateText": "May 11-13, 2027",
+   "place": "Nuremberg, Germany",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract submission",
+     "date": "2026-10-28"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-pvpmc27",
+   "short": "PVPMC Workshop 2027",
+   "name": "PV Performance Modeling Collaborative Workshop",
+   "link": "https://pvpmc.sandia.gov/",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "dateText": "May 11-13, 2027",
+   "place": "Sacramento, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstracts due",
+     "date": "2026-12-18"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-icassp27",
+   "short": "ICASSP 2027",
+   "name": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+   "link": "https://2027.ieeeicassp.org/",
+   "start": "2027-05-16",
+   "end": "2027-05-21",
+   "dateText": "May 16-21, 2027",
+   "place": "Toronto, Canada",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-09-23"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-hscc27",
+   "short": "HSCC 2027",
+   "name": "International Conference on Hybrid Systems: Computation and Control",
+   "link": "https://hscc.acm.org/2027/",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "dateText": "May 17-20, 2027",
+   "place": "Boulder, Colorado, USA",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Abstract (Regular papers; papers submitted by the deadline may be updated until November 6, 2026 23:59:59 AoE)",
+     "date": "2026-11-05"
+    },
+    {
+     "label": "Paper (Regular papers; papers submitted by the deadline may be updated until November 6, 2026 23:59:59 AoE)",
+     "date": "2026-11-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icde27",
+   "short": "ICDE 2027",
+   "name": "IEEE International Conference on Data Engineering",
+   "link": "https://icde2027.github.io/",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "dateText": "May 17-21, 2027",
+   "place": "Copenhagen, Denmark",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (first round; notification date is approximate)",
+     "date": "2026-06-11"
+    },
+    {
+     "label": "Paper (second round; notification date is approximate)",
+     "date": "2026-11-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icst2027",
+   "short": "ICST 2027",
+   "name": "IEEE International Conference on Software Testing, Verification and Validation",
+   "link": "https://conf.researchr.org/home/icst-2027",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "dateText": "May 17-21, 2027",
+   "place": "San Sebastian, Spain",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-11-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-iemdc27",
+   "short": "IEMDC 2027",
+   "name": "IEEE International Electric Machines and Drives Conference",
+   "link": "https://www.iemdc.org/",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "dateText": "May 17-20, 2027",
+   "place": "Milwaukee, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Digest submission",
+     "date": "2026-11-22"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-msst2027",
+   "short": "MSST 2027",
+   "name": "International Conference on Massive Storage Systems and Technology",
+   "link": "https://www.msstconference.org/",
+   "start": "2027-05-17",
+   "end": "2027-05-21",
+   "dateText": "May 17-21, 2027",
+   "place": "TBD",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-recomb27",
+   "short": "RECOMB 2027",
+   "name": "International Conference on Research inComputational Molecular Biology",
+   "link": "https://recomb.org/recomb2027/",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "dateText": "May 17-20, 2027",
+   "place": "Toronto, Canada",
+   "departments": [
+    "cse",
+    "it",
+    "ds",
+    "biotech"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-28"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-rtas2027",
+   "short": "RTAS 2027",
+   "name": "IEEE Real-Time and Embedded Technology and Applications Symposium",
+   "link": "https://2027.rtas.org/",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "dateText": "May 17-20, 2027",
+   "place": "Boulder, Colorado",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Submission Deadline (Firm); Author notification date is tentative.)",
+     "date": "2026-11-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sp27",
+   "short": "S&P 2027",
+   "name": "IEEE Symposium on Security and Privacy",
+   "link": "https://sp2027.ieee-security.org/index.html",
+   "start": "2027-05-17",
+   "end": "2027-05-19",
+   "dateText": "May 17-19, 2027",
+   "place": "MONTREAL, CANADA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (First Paper submission deadline)",
+     "date": "2026-06-04"
+    },
+    {
+     "label": "Paper (First Paper submission deadline)",
+     "date": "2026-06-11"
+    },
+    {
+     "label": "Abstract (Second Paper submission deadline)",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Paper (Second Paper submission deadline)",
+     "date": "2026-11-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sensys27",
+   "short": "SenSys 2027",
+   "name": "ACM Conference on Embedded Networked Sensor Systems",
+   "link": "https://sensys.acm.org/2027/",
+   "start": "2027-05-17",
+   "end": "2027-05-20",
+   "dateText": "May 17-20, 2027",
+   "place": "Boulder, CO, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (1st deadline)",
+     "date": "2026-05-29"
+    },
+    {
+     "label": "Paper (1st deadline)",
+     "date": "2026-06-05"
+    },
+    {
+     "label": "Abstract (2nd deadline)",
+     "date": "2026-10-29"
+    },
+    {
+     "label": "Paper (2nd deadline)",
+     "date": "2026-11-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ecce-asia27",
+   "short": "ECCE Asia 2027",
+   "name": "IEEE Energy Conversion Congress and Exposition Asia",
+   "link": "https://www.icpe-conf.org/",
+   "start": "2027-05-23",
+   "end": "2027-05-26",
+   "dateText": "May 23-26, 2027",
+   "place": "Seoul, South Korea",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Digest submission (extended)",
+     "date": "2026-11-22"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-eswc27",
+   "short": "ESWC 2027",
+   "name": "European Semantic Web Conference",
+   "link": "https://2027.eswc-conferences.org/",
+   "start": "2027-05-23",
+   "end": "2027-05-27",
+   "dateText": "May 23-27, 2027",
+   "place": "Limassol, Cyprus",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Research track; rebuttal period January 26-29, 2027)",
+     "date": "2026-12-10"
+    },
+    {
+     "label": "Paper (Research track; rebuttal period January 26-29, 2027)",
+     "date": "2026-12-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ccgrid27",
+   "short": "CCGRID 2027",
+   "name": "IEEE International Symposium on Cluster, Cloud and Internet Computing",
+   "link": "https://hpcclab.org/ccgrid27/",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "dateText": "May 24-27, 2027",
+   "place": "Dallas-Fort Worth, Texas, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ets2027",
+   "short": "ETS 2027",
+   "name": "IEEE European Test Symposium",
+   "link": "https://www.ets2027.co.uk/",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "dateText": "May 24-27, 2027",
+   "place": "London, UK",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.)",
+     "date": "2026-12-15"
+    },
+    {
+     "label": "Paper (Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.)",
+     "date": "2026-12-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iacr-fse27",
+   "short": "FSE 2027",
+   "name": "Fast Software Encryption",
+   "link": "https://fse.iacr.org/2027/",
+   "start": "2027-05-24",
+   "end": "2027-05-28",
+   "dateText": "May 24-28, 2027",
+   "place": "Maastricht, Netherlands",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (ToSC, Volume 2026, Issue 4 Submission deadline)",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Paper (ToSC, Volume 2027, Issue 1 Submission deadline)",
+     "date": "2026-12-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-hotos27",
+   "short": "HotOS 2027",
+   "name": "USENIX Workshop on Hot Topics in Operating Systems",
+   "link": "https://sigops.org/s/conferences/hotos/2027/",
+   "start": "2027-05-24",
+   "end": "2027-05-26",
+   "dateText": "May 24-26, 2027",
+   "place": "Burghausen, Bavaria, Germany",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icra27",
+   "short": "ICRA 2027",
+   "name": "IEEE International Conference on Robotics and Automation",
+   "link": "https://2027.ieee-icra.org/",
+   "start": "2027-05-24",
+   "end": "2027-05-28",
+   "dateText": "May 24-28, 2027",
+   "place": "Seoul, Republic of Korea",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds",
+    "mech",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Extended submission deadline)",
+     "date": "2026-09-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-infocom27",
+   "short": "INFOCOM 2027",
+   "name": "IEEE International Conference on Computer Communications",
+   "link": "https://infocom2027.ieee-infocom.org/",
+   "start": "2027-05-24",
+   "end": "2027-05-27",
+   "dateText": "May 24 - 27, 2027",
+   "place": "Honolulu, HI, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-07-24"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cf2027",
+   "short": "CF 2027",
+   "name": "ACM International Conference on Computing Frontiers",
+   "link": "https://www.computingfrontiers.org/2027/",
+   "start": "2027-05-25",
+   "end": "2027-05-27",
+   "dateText": "May 25-27, 2027",
+   "place": "Trento, Italy",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-18"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cscwd27",
+   "short": "CSCWD 2027",
+   "name": "International Conference on Computer Supported Cooperative Work in Design",
+   "link": "https://cscwd2027.dailyeliteevents.com.au/",
+   "start": "2027-05-26",
+   "end": "2027-05-28",
+   "dateText": "May 26-28, 2027",
+   "place": "Brisbane, Australia",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (Paper submission due (extended))",
+     "date": "2026-11-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-rpg-global27",
+   "short": "RPG 2027",
+   "name": "IET International Conference on Renewable Power Generation and Future Power Systems",
+   "link": "https://renewablepower.theiet.org/rpg-global-2027",
+   "start": "2027-05-26",
+   "end": "2027-05-27",
+   "dateText": "May 26-27, 2027",
+   "place": "Birmingham, United Kingdom",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Full paper submission",
+     "date": "2026-12-11"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-dasfaa27",
+   "short": "DASFAA 2027",
+   "name": "Database Systems for Advanced Applications",
+   "link": "https://dasfaa2027.github.io/",
+   "start": "2027-05-27",
+   "end": "2027-05-30",
+   "dateText": "May 27-30, 2027",
+   "place": "Shenyang, China",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Research papers)",
+     "date": "2026-11-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-icsemt-2027",
+   "dateText": "",
+   "short": "ICSEMT 2027",
+   "name": "International Conference on Sustainable Energy, Materials and Techniques",
+   "link": "https://v1.nitj.ac.in/icsemt_2027/",
+   "start": "2027-05-28",
+   "end": "2027-05-30",
+   "place": "NIT Jalandhar, Punjab, India",
+   "departments": [
+    "mech"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-05"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-10"
+    }
+   ],
+   "note": "Organised by the Department of Mechanical Engineering. Proceedings with IOP Publishing.",
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://v1.nitj.ac.in/icsemt_2027/"
+  },
+  {
+   "id": "ccf-icc27",
+   "short": "ICC 2027",
+   "name": "IEEE International Conference on Communications",
+   "link": "https://icc2027.ieee-icc.org",
+   "start": "2027-05-30",
+   "end": "2027-06-03",
+   "dateText": "May 30 - June 3, 2027",
+   "place": "Washington, DC, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eurovis2027",
+   "short": "EuroVis 2027",
+   "name": "Eurographics Conference on Visualization",
+   "link": "https://eurovis27.github.io/web/",
+   "start": "2027-05-31",
+   "end": "2027-06-04",
+   "dateText": "May 31-June 4, 2027",
+   "place": "Stuttgart, Germany",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Full papers)",
+     "date": "2026-11-23"
+    },
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-12-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ipdps27",
+   "short": "IPDPS 2027",
+   "name": "IEEE International Parallel and Distributed Processing Symposium",
+   "link": "https://www.ipdps.org/",
+   "start": "2027-06-01",
+   "end": "2027-06-05",
+   "dateText": "June 1-5, 2027",
+   "place": "Seattle, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-naacl27",
+   "short": "NAACL 2027",
+   "name": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+   "link": "https://2027.naacl.org/",
+   "start": "2027-06-01",
+   "end": "2027-06-05",
+   "dateText": "June 1-5, 2027",
+   "place": "San Francisco, California, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (ARR Submission)",
+     "date": "2026-10-12"
+    },
+    {
+     "label": "Paper (NAACL commitment after ARR meta-reviews; reviewed papers only)",
+     "date": "2026-12-23"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-casa2027",
+   "short": "CASA 2027",
+   "name": "International Conference on Computer Animation and Social Agents",
+   "link": "https://www.cgs-network.org/casaxr27/",
+   "start": "2027-06-04",
+   "end": "2027-06-06",
+   "dateText": "June 4-6, 2027",
+   "place": "Xi'an, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-e-energy27",
+   "short": "e-Energy 2027",
+   "name": "ACM International Conference on Future and Sustainable Energy Systems",
+   "link": "https://energy.acm.org/conferences/eenergy/2027/",
+   "start": "2027-06-05",
+   "end": "2027-06-11",
+   "dateText": "June 5-11, 2027",
+   "place": "Atlanta, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract registration (fall deadline)",
+     "date": "2026-09-11"
+    },
+    {
+     "label": "Paper submission (fall deadline)",
+     "date": "2026-09-18"
+    },
+    {
+     "label": "Abstract registration (winter deadline)",
+     "date": "2027-01-08"
+    },
+    {
+     "label": "Paper submission (winter deadline)",
+     "date": "2027-01-15"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-ics27",
+   "short": "ICS 2027",
+   "name": "ACM International Conference on Supercomputing",
+   "link": "https://klab-ai3.github.io/ics2027/",
+   "start": "2027-06-05",
+   "end": "2027-06-08",
+   "dateText": "June 5-8, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-isca27",
+   "short": "ISCA 2027",
+   "name": "International Symposium on Computer Architecture",
+   "link": "https://iscaconf.org/isca2027/",
+   "start": "2027-06-05",
+   "end": "2027-06-09",
+   "dateText": "June 5-9, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Main Track; rebuttal/revision period: February 16-March 8, 2027)",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Paper (Main Track; rebuttal/revision period: February 16-March 8, 2027)",
+     "date": "2026-11-16"
+    },
+    {
+     "label": "Abstract (Industry Track; rebuttal period: February 15-26, 2027)",
+     "date": "2026-12-06"
+    },
+    {
+     "label": "Paper (Industry Track; rebuttal period: February 15-26, 2027)",
+     "date": "2026-12-13"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pldi27",
+   "short": "PLDI 2027",
+   "name": "ACM SIGPLAN Conference on Programming Language Design & Implementation",
+   "link": "https://pldi27.sigplan.org/",
+   "start": "2027-06-05",
+   "end": "2027-06-11",
+   "dateText": "June 5-11, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-11-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-spaa27",
+   "short": "SPAA 2027",
+   "name": "ACM Symposium on Parallelism in Algorithms and Architectures",
+   "link": "https://spaa.acm.org/",
+   "start": "2027-06-05",
+   "end": "2027-06-11",
+   "dateText": "June 5 - June 11, 2027",
+   "place": "Atlanta, GA, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Cycle 1)",
+     "date": "2026-09-18"
+    },
+    {
+     "label": "Paper (Cycle 1)",
+     "date": "2026-09-25"
+    },
+    {
+     "label": "Abstract (Cycle 2)",
+     "date": "2027-01-22"
+    },
+    {
+     "label": "Paper (Cycle 2)",
+     "date": "2027-01-29"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ipst27",
+   "short": "IPST 2027",
+   "name": "International Conference on Power Systems Transients",
+   "link": "https://ipst2027.org/",
+   "start": "2027-06-06",
+   "end": "2027-06-10",
+   "dateText": "June 6-10, 2027",
+   "place": "Bologna, Italy",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "First submission (full paper) (extended)",
+     "date": "2027-01-18"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-iscas27",
+   "short": "ISCAS 2027",
+   "name": "IEEE International Symposium on Circuits and Systems",
+   "link": "https://2027.ieee-iscas.org/",
+   "start": "2027-06-06",
+   "end": "2027-06-09",
+   "dateText": "June 6-9, 2027",
+   "place": "Bordeaux, France",
+   "departments": [
+    "cse",
+    "ece",
+    "eee"
+   ],
+   "rank": "CCF B, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-stoc27",
+   "short": "STOC 2027",
+   "name": "ACM Symposium on the Theory of Computing",
+   "link": "https://acm-stoc.org/stoc2027/",
+   "start": "2027-06-06",
+   "end": "2027-06-11",
+   "dateText": "June 6-11, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-11-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-caise27",
+   "short": "CAiSE 2027",
+   "name": "International Conference on Advanced Information Systems Engineering",
+   "link": "https://deal.us.es/caise27/",
+   "start": "2027-06-07",
+   "end": "2027-06-11",
+   "dateText": "June 7-11, 2027",
+   "place": "Seville, Spain",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-04"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-emi-2027",
+   "dateText": "",
+   "short": "EMI 2027",
+   "name": "ASCE Engineering Mechanics Institute Conference",
+   "link": "https://www.emi-conference.org/",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "place": "Orlando, Florida, USA",
+   "departments": [
+    "civil",
+    "mech"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-31"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://www.emi-conference.org/"
+  },
+  {
+   "id": "ccf-hpdc2027",
+   "short": "HPDC 2027",
+   "name": "ACM Symposium on High-Performance Parallel and Distributed Computing",
+   "link": "https://hpdc.sci.utah.edu/2027/",
+   "start": "2027-06-07",
+   "end": "2027-06-09",
+   "dateText": "June 7-9, 2027",
+   "place": "Atlanta, GA, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icmr27",
+   "short": "ICMR 2027",
+   "name": "ACM SIGMM International Conference on Multimedia Retrieval",
+   "link": "https://www.icmr2027.org/",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "dateText": "June 7-10, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iwqos27",
+   "short": "IWQoS 2027",
+   "name": "IEEE/ACM International Symposium on Quality of Service",
+   "link": "https://iwqos2027.ieee-iwqos.org/",
+   "start": "2027-06-07",
+   "end": "2027-06-09",
+   "dateText": "June 7-9, 2027",
+   "place": "Atlanta, Georgia, United States",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sais27",
+   "short": "SAIS 2027",
+   "name": "USENIX Conference on Secure Agentic-AI Systems",
+   "link": "https://www.usenix.org/conference/sais27",
+   "start": "2027-06-07",
+   "end": "2027-06-08",
+   "dateText": "June 7-8, 2027",
+   "place": "Santa Clara, CA, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Paper submission deadline)",
+     "date": "2027-02-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigmetrics27",
+   "short": "SIGMETRICS 2027",
+   "name": "ACM Special Interest Group on Measurement and Evaluation",
+   "link": "https://www.sigmetrics.org/sigmetrics2027/",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "dateText": "June 7-10, 2027",
+   "place": "Atlanta, Georgia, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (summer round)",
+     "date": "2026-07-03"
+    },
+    {
+     "label": "Paper (summer round)",
+     "date": "2026-07-10"
+    },
+    {
+     "label": "Abstract (fall round)",
+     "date": "2026-10-02"
+    },
+    {
+     "label": "Paper (fall round)",
+     "date": "2026-10-09"
+    },
+    {
+     "label": "Abstract (winter round)",
+     "date": "2027-01-04"
+    },
+    {
+     "label": "Paper (winter round)",
+     "date": "2027-01-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cpes27",
+   "short": "IFAC CPES 2027",
+   "name": "IFAC Symposium on Control of Power and Energy Systems",
+   "link": "https://cpes2027.org/",
+   "start": "2027-06-10",
+   "end": "2027-06-12",
+   "dateText": "June 10-12, 2027",
+   "place": "Cluj-Napoca, Romania",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract registration",
+     "date": "2027-01-26"
+    },
+    {
+     "label": "Draft paper submission",
+     "date": "2027-02-02"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-compel27",
+   "short": "COMPEL 2027",
+   "name": "IEEE Workshop on Control and Modeling for Power Electronics",
+   "link": "https://www.ieee-pels.org/conferences/",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "dateText": "June 13-16, 2027",
+   "place": "Austin, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-networking27",
+   "short": "Networking 2027",
+   "name": "IFIP International Conference on Networking",
+   "link": "https://networking.ifip.org/2027/",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "dateText": "June 13-16, 2027",
+   "place": "Dublin, Ireland",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-15"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pedg27",
+   "short": "PEDG 2027",
+   "name": "IEEE International Symposium on Power Electronics for Distributed Generation Systems",
+   "link": "https://www.ieee-pels.org/conferences/",
+   "start": "2027-06-13",
+   "end": "2027-06-16",
+   "dateText": "June 13-16, 2027",
+   "place": "Edmonton, Canada",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-pods27",
+   "short": "PODS 2027",
+   "name": "ACM Symposium on Principles of Database Systems",
+   "link": "https://2027.sigmod.org/",
+   "start": "2027-06-13",
+   "end": "2027-06-18",
+   "dateText": "June 13-18, 2027",
+   "place": "Huntington Beach, California, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (First Submission Cycle)",
+     "date": "2026-05-23"
+    },
+    {
+     "label": "Paper (First Submission Cycle)",
+     "date": "2026-05-30"
+    },
+    {
+     "label": "Abstract (Second Submission Cycle)",
+     "date": "2026-12-03"
+    },
+    {
+     "label": "Paper (Second Submission Cycle)",
+     "date": "2026-12-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigmod27",
+   "short": "SIGMOD 2027",
+   "name": "ACM Conference on Management of Data",
+   "link": "https://2027.sigmod.org/",
+   "start": "2027-06-13",
+   "end": "2027-06-18",
+   "dateText": "June 13-18, 2027",
+   "place": "Huntington Beach, CA, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (round 1)",
+     "date": "2026-01-10"
+    },
+    {
+     "label": "Paper (round 1)",
+     "date": "2026-01-17"
+    },
+    {
+     "label": "Abstract (round 2)",
+     "date": "2026-04-10"
+    },
+    {
+     "label": "Paper (round 2)",
+     "date": "2026-04-17"
+    },
+    {
+     "label": "Abstract (round 3)",
+     "date": "2026-07-10"
+    },
+    {
+     "label": "Paper (round 3)",
+     "date": "2026-07-17"
+    },
+    {
+     "label": "Abstract (round 4)",
+     "date": "2026-10-10"
+    },
+    {
+     "label": "Paper (round 4)",
+     "date": "2026-10-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cired27",
+   "short": "CIRED 2027",
+   "name": "International Conference and Exhibition on Electricity Distribution",
+   "link": "https://2027.cired.net/",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "dateText": "June 14-17, 2027",
+   "place": "Stockholm, Sweden",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract submission",
+     "date": "2026-09-14"
+    },
+    {
+     "label": "Full paper submission",
+     "date": "2027-01-22"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-codaspy2027",
+   "short": "CODASPY 2027",
+   "name": "ACM Conference on Data and Application Security and Privacy",
+   "link": "https://www.codaspy.org/2027/",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "dateText": "June 14-17, 2027",
+   "place": "Fort Collins, Colorado, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-30"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ijcnn2027",
+   "short": "IJCNN 2027",
+   "name": "International Joint Conference on Neural Networks",
+   "link": "https://ijcnn.org/2027",
+   "start": "2027-06-14",
+   "end": "2027-06-18",
+   "dateText": "June 14 - 18, 2027",
+   "place": "Cape Town, South Africa",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sec27",
+   "short": "SEC 2027",
+   "name": "IFIP International Information Security Conference",
+   "link": "https://ifipsec.org/",
+   "start": "2027-06-14",
+   "end": "2027-06-16",
+   "dateText": "June 14-16, 2027",
+   "place": "Linköping University, Linköping, Sweden",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers)",
+     "date": "2026-12-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ease27",
+   "short": "EASE 2027",
+   "name": "International Conference on Evaluation and Assessment in Software Engineering",
+   "link": "https://conf.researchr.org/home/ease-2027",
+   "start": "2027-06-15",
+   "end": "2027-06-18",
+   "dateText": "June 15 - 18, 2027",
+   "place": "Hanoi, Vietnam",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research Papers)",
+     "date": "2027-01-15"
+    },
+    {
+     "label": "Paper (Research Papers)",
+     "date": "2027-01-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-gi27",
+   "short": "GI 2027",
+   "name": "Graphics Interface",
+   "link": "https://conferences.graphicsinterface.org/2027",
+   "start": "2027-06-15",
+   "end": "2027-06-18",
+   "dateText": "June 15-18, 2027",
+   "place": "Winnipeg, Canada",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-itec27",
+   "short": "ITEC 2027",
+   "name": "IEEE Transportation Electrification Conference and Expo",
+   "link": "https://itec-conf.com/",
+   "start": "2027-06-16",
+   "end": "2027-06-18",
+   "dateText": "June 16-18, 2027",
+   "place": "Novi, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Final paper proposal digest submission",
+     "date": "2026-11-20"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-gmp27",
+   "short": "GMP 2027",
+   "name": "International Conference on Geometric Modeling and Processing",
+   "link": "https://gmp-conference-2027.github.io/gmp2027/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-14"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-21"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-idc27",
+   "short": "IDC 2027",
+   "name": "ACM Interaction Design and Children Conference",
+   "link": "https://idc.acm.org/2027/",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "dateText": "June 21-24, 2027",
+   "place": "Seattle, Washington, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract (Full and Short Papers; abstract deadline includes author information)",
+     "date": "2027-01-18"
+    },
+    {
+     "label": "Paper (Full and Short Papers; abstract deadline includes author information)",
+     "date": "2027-01-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-lics27",
+   "short": "LICS 2027",
+   "name": "IEEE Symposium on Logic in Computer Science",
+   "link": "https://lics.siglog.org/lics27/",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "dateText": "June 21-24, 2027",
+   "place": "Montréal, Canada",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-14"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-21"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mobisys27",
+   "short": "MobiSys 2027",
+   "name": "ACM International Conference on Mobile Systems, Applications, and Services",
+   "link": "https://www.sigmobile.org/mobisys/2027/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Ho Chi Minh City, Vietnam",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults.)",
+     "date": "2026-11-27"
+    },
+    {
+     "label": "Paper (Acceptance is conditional on shepherding. March 6 is date-only; clock and time zone are repository defaults.)",
+     "date": "2026-12-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sgp27",
+   "short": "SGP 2027",
+   "name": "Eurographics Symposium on Geometry Processing",
+   "link": "https://sgp2027.github.io/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-smi27",
+   "short": "SMI 2027",
+   "name": "Shape Modeling International",
+   "link": "https://smiconf.github.io/2027/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract (Abstract submission is a soft deadline)",
+     "date": "2027-03-01"
+    },
+    {
+     "label": "Paper (Abstract submission is a soft deadline)",
+     "date": "2027-03-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-socg27",
+   "short": "SOCG 2027",
+   "name": "International Symposium on Computational Geometry",
+   "link": "https://cgweek27.computational-geometry.org/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Bengaluru, India",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Submission registration: November 25, 2026, 23:59 AoE)",
+     "date": "2026-12-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-spm27",
+   "short": "SPM 2027",
+   "name": "Symposium on Solid and Physical Modeling",
+   "link": "https://spmconf2027.github.io/",
+   "start": "2027-06-21",
+   "end": "2027-06-25",
+   "dateText": "June 21-25, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE C",
+   "deadlines": [
+    {
+     "label": "Abstract (First review notification: Mar 26, 2027; revised paper due: Apr 23, 2027)",
+     "date": "2027-01-31"
+    },
+    {
+     "label": "Paper (First review notification: Mar 26, 2027; revised paper due: Apr 23, 2027)",
+     "date": "2027-02-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-wowmom27",
+   "short": "WoWMoM 2027",
+   "name": "IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks",
+   "link": "https://wowmom2027.dii.unipi.it/index.html",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "dateText": "June 21-24, 2027",
+   "place": "Irvine, California, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cvpr27",
+   "short": "CVPR 2027",
+   "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "link": "https://cvpr.thecvf.com/Conferences/2027",
+   "start": "2027-06-22",
+   "end": "2027-06-24",
+   "dateText": "June 22-24, 2027",
+   "place": "Seattle, WA, United States",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-dsn27",
+   "short": "DSN 2027",
+   "name": "International Conference on Dependable Systems and Networks",
+   "link": "https://dsn2027-berlin.github.io/",
+   "start": "2027-06-22",
+   "end": "2027-06-25",
+   "dateText": "June 22-25, 2027",
+   "place": "Berlin, Germany",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mlsys27",
+   "short": "MLSys 2027",
+   "name": "Conference on Machine Learning and Systems",
+   "link": "https://mlsys.org/",
+   "start": "2027-06-22",
+   "end": "2027-06-24",
+   "dateText": "June 22-24, 2027",
+   "place": "Bellevue, Washington, USA",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-bis2027",
+   "short": "BIS 2027",
+   "name": "International Conference on Business Information Systems",
+   "link": "https://bisconf.org/2027/",
+   "start": "2027-06-23",
+   "end": "2027-06-25",
+   "dateText": "June 23-25, 2027",
+   "place": "Poznań, Poland",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icdf2c27",
+   "short": "ICDF2C 2027",
+   "name": "International Conference on Digital Forensics & Cyber Crime",
+   "link": "https://icdf2c.eai-conferences.org/2027/",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "dateText": "June 25-27, 2027",
+   "place": "New York, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (Full Paper Submission deadline)",
+     "date": "2026-12-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ias-am27",
+   "short": "IEEE IAS Annual Meeting 2027",
+   "name": "IEEE Industry Applications Society Annual Meeting",
+   "link": "https://ias-am.ieee.org/2027/",
+   "start": "2027-06-27",
+   "end": "2027-07-01",
+   "dateText": "June 27 - July 1, 2027",
+   "place": "Rome, Italy",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Digest submission (extended)",
+     "date": "2026-12-14"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-isit27",
+   "short": "ISIT 2027",
+   "name": "IEEE International Symposium on Information Theory",
+   "link": "https://2027.ieee-isit.org/",
+   "start": "2027-06-27",
+   "end": "2027-07-02",
+   "dateText": "June 27 - July 2, 2027",
+   "place": "Sorrento, Italy",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-acns27",
+   "short": "ACNS 2027",
+   "name": "Applied Cryptography and Network Security",
+   "link": "https://acns2027.isg.rhul.ac.uk/",
+   "start": "2027-06-28",
+   "end": "2027-07-01",
+   "dateText": "June 28 - July 1, 2027",
+   "place": "Royal Holloway, Egham, UK",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper (Cycle 1 Submission deadline)",
+     "date": "2026-09-24"
+    },
+    {
+     "label": "Paper (Cycle 2 Submission deadline)",
+     "date": "2027-01-21"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-colt27",
+   "short": "COLT 2027",
+   "name": "Annual Conference on Learning Theory",
+   "link": "https://learningtheory.org/colt2027/",
+   "start": "2027-06-28",
+   "end": "2027-07-02",
+   "dateText": "June 28 - July 2, 2027",
+   "place": "Tokyo, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Expected rebuttal March 29 - April 2; author notification on or before May 3.)",
+     "date": "2027-01-29"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-dis27",
+   "short": "DIS 2027",
+   "name": "ACM Conference on Designing Interactive Systems",
+   "link": "https://dis.acm.org/2027/",
+   "start": "2027-06-28",
+   "end": "2027-07-02",
+   "dateText": "June 28 - July 2, 2027",
+   "place": "Stockholm, Sweden",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ecoop27",
+   "short": "ECOOP 2027",
+   "name": "European Conference on Object-Oriented Programming",
+   "link": "https://2027.ecoop.org/",
+   "start": "2027-06-28",
+   "end": "2027-07-02",
+   "dateText": "June 28 - July 2, 2027",
+   "place": "Turin, Italy",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Submission R1)",
+     "date": "2026-11-19"
+    },
+    {
+     "label": "Paper (Submission R2)",
+     "date": "2027-02-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mdm27",
+   "short": "MDM 2027",
+   "name": "IEEE International Conference on Mobile Data Management",
+   "link": "https://mdm2027.github.io/index.html",
+   "start": "2027-06-28",
+   "end": "2027-07-01",
+   "dateText": "June 28 - July 1, 2027",
+   "place": "Hamilton, New Zealand",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-atc2027",
+   "short": "SIGOPS ATC 2027",
+   "name": "ACM SIGOPS Annual Technical Conference",
+   "link": "https://atc.sigops.org/2027/",
+   "start": "2027-06-28",
+   "end": "2027-07-01",
+   "dateText": "June 28-July 1, 2027",
+   "place": "Rennes, France",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pakdd27",
+   "short": "PAKDD 2027",
+   "name": "Pacific-Asia Conference on Knowledge Discovery and Data Mining",
+   "link": "https://www.pakdd2027.org/",
+   "start": "2027-06-29",
+   "end": "2027-07-02",
+   "dateText": "June 29-July 2, 2027",
+   "place": "Wellington, New Zealand",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icaps27",
+   "short": "ICAPS 2027",
+   "name": "International Conference on Automated Planning and Scheduling",
+   "link": "https://icaps27.icaps-conference.org/",
+   "start": "2027-06-30",
+   "end": "2027-07-02",
+   "dateText": "June 30 - July 2, 2027",
+   "place": "Columbia, SC, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-07"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-14"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-isie27",
+   "short": "ISIE 2027",
+   "name": "IEEE International Symposium on Industrial Electronics",
+   "link": "https://isie2027.ieee-ies.org/",
+   "start": "2027-06-30",
+   "end": "2027-07-03",
+   "dateText": "June 30 - July 3, 2027",
+   "place": "Paris, France",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Regular paper submission (extended)",
+     "date": "2027-01-22"
+    },
+    {
+     "label": "Work-in-progress paper submission",
+     "date": "2027-04-01"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-cgi27",
+   "short": "CGI 2027",
+   "name": "Computer Graphics International",
+   "link": "https://cgs-network.org/cgi27/",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "dateText": "July 5-9, 2027",
+   "place": "Cairns, Australia",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (Regular conference papers (LNCS proceedings track))",
+     "date": "2027-04-21"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ecscw27",
+   "short": "ECSCW 2027",
+   "name": "European Conference on Computer Supported Cooperative Work",
+   "link": "https://ecscw.eusset.eu/2027/",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "dateText": "July 5-9, 2027",
+   "place": "Limassol, Cyprus",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-egsr2027",
+   "short": "EGSR 2027",
+   "name": "Eurographics Symposium on Rendering",
+   "link": "https://www.egsr2027.usi.ch/",
+   "start": "2027-07-05",
+   "end": "2027-07-07",
+   "dateText": "July 5-7, 2027",
+   "place": "Università della Svizzera italiana, Lugano, Switzerland",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-eurosp27",
+   "short": "EuroS&P 2027",
+   "name": "IEEE European Symposium on Security and Privacy",
+   "link": "https://eurosp2027.ieee-security.org/",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "dateText": "July 5 - 9, 2027",
+   "place": "Madrid, Spain",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icalp27",
+   "short": "ICALP 2027",
+   "name": "EATCS International Colloquium on Automata, Languages, and Programming",
+   "link": "https://icalp.uj.edu.pl/",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "dateText": "July 5-9, 2027",
+   "place": "Kraków, Poland",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Track B first round; Track A and Track B second round TBA)",
+     "date": "2026-09-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icdcs27",
+   "short": "ICDCS 2027",
+   "name": "IEEE International Conference on Distributed Computing Systems",
+   "link": "https://icdcs2027.icdcs.org/",
+   "start": "2027-07-05",
+   "end": "2027-07-08",
+   "dateText": "July 5-8, 2027",
+   "place": "Melbourne, Australia",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-06"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-13"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sat27",
+   "short": "SAT 2027",
+   "name": "International Conference on Theory and Applications of Satisfiability Testing",
+   "link": "https://satisfiability.org/SAT27/",
+   "start": "2027-07-05",
+   "end": "2027-07-09",
+   "dateText": "July 5-9, 2027",
+   "place": "Barcelona, Spain",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-02-15"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-rss27",
+   "short": "RSS 2027",
+   "name": "Robotics Science and Systems",
+   "link": "https://roboticsconference.org/",
+   "start": "2027-07-06",
+   "end": "2027-07-11",
+   "dateText": "July 6-11, 2027",
+   "place": "Athens, Greece",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds",
+    "mech"
+   ],
+   "rank": "CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Stage 1: initial 6-page extended abstract submission)",
+     "date": "2026-12-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-acc27",
+   "short": "ACC 2027",
+   "name": "American Control Conference",
+   "link": "https://acc2027.a2c2.org/",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "dateText": "July 7-9, 2027",
+   "place": "Philadelphia, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Joint ACC + L-CSS manuscript submission",
+     "date": "2026-09-11"
+    },
+    {
+     "label": "ACC manuscript submission",
+     "date": "2026-10-02"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-acisp27",
+   "short": "ACISP 2027",
+   "name": "Australasia Conference on Information Security and Privacy",
+   "link": "https://acisp.org/",
+   "start": "2027-07-07",
+   "end": "2027-07-10",
+   "dateText": "July 7-10, 2027",
+   "place": "Melbourne, Australia",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (1st round Deadline)",
+     "date": "2026-11-30"
+    },
+    {
+     "label": "Paper (2nd round Deadline)",
+     "date": "2027-03-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-osdi2027",
+   "short": "OSDI 2027",
+   "name": "USENIX Symposium on Operating Systems Design and Implementation",
+   "link": "https://www.usenix.org/conference/osdi27",
+   "start": "2027-07-07",
+   "end": "2027-07-09",
+   "dateText": "July 7-9, 2027",
+   "place": "Baltimore, MD, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-computing27",
+   "short": "SAI 2027",
+   "name": "Computing Conference (SAI)",
+   "link": "https://saiconference.com/Computing",
+   "start": "2027-07-08",
+   "end": "2027-07-09",
+   "dateText": "July 8-9, 2027",
+   "place": "London, United Kingdom",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Round 1)",
+     "date": "2026-11-01"
+    },
+    {
+     "label": "Paper (Round 2)",
+     "date": "2027-01-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-dac27",
+   "short": "DAC 2027",
+   "name": "Design Automation Conference",
+   "link": "https://dac.com/2027/authors/call-for-contributions",
+   "start": "2027-07-11",
+   "end": "2027-07-14",
+   "dateText": "July 11-14, 2027",
+   "place": "San Jose, CA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-11-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-asiaccs27",
+   "short": "AsiaCCS 2027",
+   "name": "Asia Conference on Computer and Communications Security",
+   "link": "https://asiaccs2027.cityu.edu.mo/index.html",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "dateText": "July 12-16, 2027",
+   "place": "Macau, China",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (1st round Deadline)",
+     "date": "2026-08-21"
+    },
+    {
+     "label": "Paper (2nd round Deadline)",
+     "date": "2026-12-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fse27",
+   "short": "FSE 2027",
+   "name": "ACM International Conference on the Foundations of Software Engineering",
+   "link": "https://conf.researchr.org/home/fse-2027",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "dateText": "July 12-16, 2027",
+   "place": "Shenzhen, China",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-10-03"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-gecco27",
+   "short": "GECCO 2027",
+   "name": "Genetic and Evolutionary Computation Conference",
+   "link": "https://gecco-2027.sigevo.org/HomePage",
+   "start": "2027-07-12",
+   "end": "2027-07-16",
+   "dateText": "July 12-16, 2027",
+   "place": "Kraków, Poland",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-18"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icccn27",
+   "short": "ICCCN 2027",
+   "name": "IEEE International Conference on Computer Communications and Networks",
+   "link": "http://www.icccn.org/ICCCN27/",
+   "start": "2027-07-12",
+   "end": "2027-07-15",
+   "dateText": "July 12-15, 2027",
+   "place": "Rome, Italy",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-02-12"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-compsac27",
+   "short": "COMPSAC 2027",
+   "name": "International Computer Software and Applications Conference",
+   "link": "https://ieeecompsac.computer.org/2027/",
+   "start": "2027-07-13",
+   "end": "2027-07-16",
+   "dateText": "July 13-16, 2027",
+   "place": "Tokyo, Japan",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ecc27",
+   "short": "ECC 2027",
+   "name": "European Control Conference",
+   "link": "https://ecc27.euca-ecc.org/",
+   "start": "2027-07-13",
+   "end": "2027-07-16",
+   "dateText": "July 13-16, 2027",
+   "place": "Brussels, Belgium",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Papers submission deadline (extended)",
+     "date": "2026-11-09"
+    },
+    {
+     "label": "Industry abstracts submission deadline",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-icme27",
+   "short": "ICME 2027",
+   "name": "The IEEE International Conference on Multimedia & Expo",
+   "link": "https://2027.ieeeicme.org/",
+   "start": "2027-07-13",
+   "end": "2027-07-17",
+   "dateText": "July 13-17, 2027",
+   "place": "Xiamen, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2026-12-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-whc27",
+   "short": "WHC 2027",
+   "name": "IEEE World Haptics Conference",
+   "link": "https://2027.worldhaptics.org/",
+   "start": "2027-07-13",
+   "end": "2027-07-16",
+   "dateText": "July 13-16, 2027",
+   "place": "Boston, Massachusetts, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-29"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ismb27",
+   "short": "ISMB 2027",
+   "name": "International Conference on Intelligent Systems for Molecular Biology",
+   "link": "https://www.iscb.org/ismbeccb2027/",
+   "start": "2027-07-18",
+   "end": "2027-07-22",
+   "dateText": "July 18-22, 2027",
+   "place": "Copenhagen, Denmark",
+   "departments": [
+    "cse",
+    "it",
+    "ds",
+    "biotech"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Paper (Proceedings; conditional acceptance: March 2, 2027; revised papers due: March 18, 2027, 23:59 AoE; no extensions to submission or revision deadlines)",
+     "date": "2027-01-14"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ccc27",
+   "short": "CCC 2027",
+   "name": "Computational Complexity Conference",
+   "link": "https://computationalcomplexity.org/Archive/2027/cfp.html",
+   "start": "2027-07-19",
+   "end": "2027-07-22",
+   "dateText": "July 19-22, 2027",
+   "place": "Seattle, Washington, USA",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pets27",
+   "short": "PETS 2027",
+   "name": "Privacy Enhancing Technologies Symposium",
+   "link": "https://petsymposium.org/cfp27.php",
+   "start": "2027-07-19",
+   "end": "2027-07-24",
+   "dateText": "July 19-24, 2027",
+   "place": "Delft, The Netherlands",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Issue 1 Paper Submission Deadline)",
+     "date": "2026-05-31"
+    },
+    {
+     "label": "Paper (Issue 2 Paper Submission Deadline)",
+     "date": "2026-08-31"
+    },
+    {
+     "label": "Paper (Issue 3 Paper Submission Deadline)",
+     "date": "2026-11-30"
+    },
+    {
+     "label": "Paper (Issue 4 Paper Submission Deadline)",
+     "date": "2027-02-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sacmat27",
+   "short": "SACMAT 2027",
+   "name": "ACM Symposium on Access Control Models and Technologies",
+   "link": "https://www.sacmat.org/2027/",
+   "start": "2027-07-19",
+   "end": "2027-07-21",
+   "dateText": "July 19-21, 2027",
+   "place": "Durham, England, United Kingdom",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (First Cycle)",
+     "date": "2026-11-04"
+    },
+    {
+     "label": "Paper (Second Cycle)",
+     "date": "2027-02-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigir27",
+   "short": "SIGIR 2027",
+   "name": "International Conference on Research on Development in Information Retrieval",
+   "link": "https://sigir2027.org/",
+   "start": "2027-07-20",
+   "end": "2027-07-22",
+   "dateText": "July 20-22, 2027",
+   "place": "San Jose, California, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-14"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-21"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cav27",
+   "short": "CAV 2027",
+   "name": "International Conference on Computer-Aided Verification",
+   "link": "https://conferences.i-cav.org/2027/",
+   "start": "2027-07-21",
+   "end": "2027-07-23",
+   "dateText": "July 21-23, 2027",
+   "place": "KIT, Amsterdam, The Netherlands",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-20"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ieses27",
+   "short": "IESES 2027",
+   "name": "IEEE International Conference on Industrial Electronics for Sustainable Energy Systems",
+   "link": "https://ieses2027.ieee-ies.org/",
+   "start": "2027-07-21",
+   "end": "2027-07-23",
+   "dateText": "July 21-23, 2027",
+   "place": "Guimarães, Portugal",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper submission",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-icic27",
+   "short": "ICIC 2027",
+   "name": "International Conference on Intelligent Computing",
+   "link": "http://ic-icc.cn/2027/index.php",
+   "start": "2027-07-22",
+   "end": "2027-07-26",
+   "dateText": "July 22-26, 2027",
+   "place": "Jinan, China",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper (Regular papers; rebuttal notification April 15, 2027)",
+     "date": "2027-03-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cec2027",
+   "short": "IEEE CEC 2027",
+   "name": "IEEE Congress on Evolutionary Computation",
+   "link": "https://ieeecec.org/2027",
+   "start": "2027-07-25",
+   "end": "2027-07-28",
+   "dateText": "July 25-28, 2027",
+   "place": "Edinburgh, Scotland, UK",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pesgm27",
+   "short": "IEEE PES GM 2027",
+   "name": "IEEE Power & Energy Society General Meeting",
+   "link": "https://pes-gm.org/",
+   "start": "2027-07-25",
+   "end": "2027-07-29",
+   "dateText": "July 25-29, 2027",
+   "place": "San Francisco, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper submission",
+     "date": "2026-11-13"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-cogsci27",
+   "short": "CogSci 2027",
+   "name": "Annual Meeting of the Cognitive Science Society",
+   "link": "https://cognitivesciencesociety.org/cogsci-2027/",
+   "start": "2027-07-28",
+   "end": "2027-07-31",
+   "dateText": "July 28-31, 2027",
+   "place": "Euskalduna Bilbao Convention Centre, Bilbao, Spain",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-aom-2027",
+   "dateText": "",
+   "short": "AOM 2027",
+   "name": "Academy of Management Annual Meeting",
+   "link": "https://www.aom.org/events/annual-meeting/submitting/call-for-submissions/",
+   "start": "2027-07-30",
+   "end": "2027-08-03",
+   "place": "Vienna, Austria",
+   "departments": [
+    "mba"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-12"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://www.aom.org/events/annual-meeting/submitting/call-for-submissions/"
+  },
+  {
+   "id": "ccf-sigkdd27",
+   "short": "SIGKDD 2027",
+   "name": "ACM Knowledge Discovery and Data Mining",
+   "link": "https://kdd2027.kdd.org/",
+   "start": "2027-08-01",
+   "end": "2027-08-05",
+   "dateText": "August 1-5, 2027",
+   "place": "San Jose, California, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (1st round of 2 total rounds)",
+     "date": "2026-07-19"
+    },
+    {
+     "label": "Paper (1st round of 2 total rounds)",
+     "date": "2026-07-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-chase27",
+   "short": "CHASE 2027",
+   "name": "IEEE/ACM Conference on Connected Health: Applications, Systems and Engineering Technologies",
+   "link": "https://conferences.computer.org/chase2027/",
+   "start": "2027-08-02",
+   "end": "2027-08-05",
+   "dateText": "August 2-5, 2027",
+   "place": "Chapel Hill, NC, USA",
+   "departments": [
+    "cse",
+    "it",
+    "ds",
+    "biotech",
+    "medicine"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-01-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icml27",
+   "short": "ICML 2027",
+   "name": "International Conference on Machine Learning",
+   "link": "https://icml.cc/Conferences/2027",
+   "start": "2027-08-02",
+   "end": "2027-08-04",
+   "dateText": "August 2-4, 2027",
+   "place": "Riocentro, Rio de Janeiro, Brazil",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-14"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cog27",
+   "short": "IEEE CoG 2027",
+   "name": "IEEE Conference on Games",
+   "link": "https://cog2027.u-aizu.ac.jp/",
+   "start": "2027-08-02",
+   "end": "2027-08-05",
+   "dateText": "August 2-5, 2027",
+   "place": "Aizuwakamatsu, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (Full Technical Paper)",
+     "date": "2027-03-01"
+    },
+    {
+     "label": "Paper (Auxiliary Paper)",
+     "date": "2027-05-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pset27",
+   "short": "PSET 2027",
+   "name": "International Conference on Power Systems and Electrical Technology",
+   "link": "https://pset.org/",
+   "start": "2027-08-03",
+   "end": "2027-08-06",
+   "dateText": "August 3-6, 2027",
+   "place": "Kyoto, Japan",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Submission deadline (full papers and abstracts)",
+     "date": "2027-04-10"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-ijcai27",
+   "short": "IJCAI 2027",
+   "name": "International Joint Conference on Artificial Intelligence",
+   "link": "https://2027.ijcai.org/",
+   "start": "2027-08-07",
+   "end": "2027-08-13",
+   "dateText": "August 7-13, 2027",
+   "place": "Kyoto, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Separate satellite event: August 15-17, 2027, Hengqin, China)",
+     "date": "2027-01-04"
+    },
+    {
+     "label": "Paper (Separate satellite event: August 15-17, 2027, Hengqin, China)",
+     "date": "2027-01-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-siggraph27",
+   "short": "ACM SIGGRAPH 2027",
+   "name": "ACM SIGGRAPH Annual Conference",
+   "link": "https://s2027.siggraph.org/",
+   "start": "2027-08-08",
+   "end": "2027-08-12",
+   "dateText": "August 8 - 12, 2027",
+   "place": "Anaheim, California",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Submissions form & conflicts / paper deadline (upload deadline Jan 29))",
+     "date": "2027-01-21"
+    },
+    {
+     "label": "Paper (Submissions form & conflicts / paper deadline (upload deadline Jan 29))",
+     "date": "2027-01-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigcomm27",
+   "short": "SIGCOMM 2027",
+   "name": "ACM International Conference on Applications, Technologies, Architectures, and Protocols for Computer Communication",
+   "link": "https://conferences.sigcomm.org/sigcomm/2027/",
+   "start": "2027-08-08",
+   "end": "2027-08-12",
+   "dateText": "August 8 - 12, 2027",
+   "place": "Bangkok, Thailand",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-soups27",
+   "short": "SOUPS 2027",
+   "name": "Symposium On Usable Privacy and Security",
+   "link": "https://www.usenix.org/conference/soups2027",
+   "start": "2027-08-08",
+   "end": "2027-08-10",
+   "dateText": "August 8-10, 2027",
+   "place": "Denver, Colorado, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Mandatory paper registration requires title and abstract, not a PDF.)",
+     "date": "2027-02-18"
+    },
+    {
+     "label": "Paper (Mandatory paper registration requires title and abstract, not a PDF.)",
+     "date": "2027-02-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sstd27",
+   "short": "SSTD 2027",
+   "name": "International Symposium on Spatial and Temporal Data",
+   "link": "https://sstdconf27.github.io/",
+   "start": "2027-08-09",
+   "end": "2027-08-11",
+   "dateText": "August 9-11, 2027",
+   "place": "Raleigh, North Carolina, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD))",
+     "date": "2026-12-13"
+    },
+    {
+     "label": "Paper (Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD))",
+     "date": "2026-12-19"
+    },
+    {
+     "label": "Abstract (Round 2; Regular research papers; notification June 2027 (TBD))",
+     "date": "2027-04-04"
+    },
+    {
+     "label": "Paper (Round 2; Regular research papers; notification June 2027 (TBD))",
+     "date": "2027-04-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-uss27",
+   "short": "USENIX Security 2027",
+   "name": "USENIX Security Symposium",
+   "link": "https://www.usenix.org/conference/usenixsecurity27",
+   "start": "2027-08-11",
+   "end": "2027-08-13",
+   "dateText": "August 11-13, 2027",
+   "place": "Denver, CO, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Cycle 1 Deadline)",
+     "date": "2026-08-18"
+    },
+    {
+     "label": "Paper (Cycle 1 Deadline)",
+     "date": "2026-08-25"
+    },
+    {
+     "label": "Abstract (Cycle 2 Deadline)",
+     "date": "2027-01-19"
+    },
+    {
+     "label": "Paper (Cycle 2 Deadline)",
+     "date": "2027-01-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-uai27",
+   "short": "UAI 2027",
+   "name": "Conference on Uncertainty in Artificial Intelligence",
+   "link": "https://www.auai.org/uai2027/",
+   "start": "2027-08-17",
+   "end": "2027-08-19",
+   "dateText": "August 17-19, 2027",
+   "place": "Toronto, Canada",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icdar2027",
+   "short": "ICDAR 2027",
+   "name": "International Conference on Document Analysis and Recognition",
+   "link": "https://icdar2027.org/",
+   "start": "2027-08-18",
+   "end": "2027-08-22",
+   "dateText": "August 18 - 22, 2027",
+   "place": "Kuala Lumpur, Malaysia",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Journal track; initial decision Jan 15, revised submission Apr 1)",
+     "date": "2026-11-15"
+    },
+    {
+     "label": "Abstract (Conference track)",
+     "date": "2027-02-26"
+    },
+    {
+     "label": "Paper (Conference track)",
+     "date": "2027-03-05"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-acl27",
+   "short": "ACL 2027",
+   "name": "Annual Meeting of the Association for Computational Linguistics",
+   "link": "https://2027.aclweb.org/",
+   "start": "2027-08-20",
+   "end": "2027-08-22",
+   "dateText": "August 20-22, 2027",
+   "place": "Kyoto, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (ARR Submission)",
+     "date": "2027-01-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cade27",
+   "short": "CADE 2027",
+   "name": "The Conference on Automated Deduction",
+   "link": "https://fscd-cade.science.ru.nl/",
+   "start": "2027-08-22",
+   "end": "2027-08-25",
+   "dateText": "August 22-25, 2027",
+   "place": "Nijmegen, Netherlands",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-02-15"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-22"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-ccta27",
+   "short": "CCTA 2027",
+   "name": "IEEE Conference on Control Technology and Applications",
+   "link": "https://ccta2027.ieeecss.org/",
+   "start": "2027-08-23",
+   "end": "2027-08-25",
+   "dateText": "August 23-25, 2027",
+   "place": "Hiroshima, Japan",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Full paper submission",
+     "date": "2027-02-07"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-fscd27",
+   "short": "FSCD 2027",
+   "name": "International Conference on Formal Structures for Computation and Deduction",
+   "link": "https://fscd-cade.science.ru.nl/",
+   "start": "2027-08-23",
+   "end": "2027-08-26",
+   "dateText": "August 23-26, 2027",
+   "place": "Nijmegen, Netherlands",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-04-19"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-interact27",
+   "short": "INTERACT 2027",
+   "name": "IFIP TC13 International Conference on Human-Computer Interaction",
+   "link": "https://interact2027.org/",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "dateText": "August 23-27, 2027",
+   "place": "Tallinn, Estonia",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-re27",
+   "short": "RE 2027",
+   "name": "IEEE International Requirements Engineering Conference",
+   "link": "https://conf.researchr.org/home/RE-2027",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "dateText": "August 23-27, 2027",
+   "place": "Milan, Italy",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research Papers)",
+     "date": "2027-02-22"
+    },
+    {
+     "label": "Paper (Research Papers)",
+     "date": "2027-03-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-recsys27",
+   "short": "RecSys 2027",
+   "name": "ACM Conference on Recommender Systems",
+   "link": "https://recsys.acm.org/recsys27/",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "dateText": "August 23-27, 2027",
+   "place": "Honolulu, O‘ahu, Hawaii, USA",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-04-01"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-vldb27",
+   "short": "VLDB 2027",
+   "name": "International Conference on Very Large Data Bases",
+   "link": "https://www.vldb.org/2027/",
+   "start": "2027-08-23",
+   "end": "2027-08-27",
+   "dateText": "August 23 - August 27, 2027",
+   "place": "Athens, Greece",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-03-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-04-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-04-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-05-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-05-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-06-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-06-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-07-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-07-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-08-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-08-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-09-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-09-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-10-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-10-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-11-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-11-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-12-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2026-12-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2027-01-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-01"
+    },
+    {
+     "label": "Abstract",
+     "date": "2027-02-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-03-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icann2027",
+   "short": "ICANN 2027",
+   "name": "International Conference on Artificial Neural Networks",
+   "link": "https://e-nns.org/icann2027/",
+   "start": "2027-08-24",
+   "end": "2027-08-27",
+   "dateText": "August 24-27, 2027",
+   "place": "Linköping, Sweden",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-03-16"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-sdemped-2027",
+   "dateText": "",
+   "short": "SDEMPED 2027",
+   "name": "IEEE International Symposium on Diagnostics for Electrical Machines, Power Electronics and Drives",
+   "link": "https://ieee-sdemped.org/",
+   "start": "2027-08-24",
+   "end": "2027-08-27",
+   "place": "Tallinn, Estonia",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-15"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://ieee-sdemped.org/"
+  },
+  {
+   "id": "ccf-ecaf27",
+   "short": "ECAF 2027",
+   "name": "European Conference on Algorithmic Fairness",
+   "link": "https://2027.ecafconference.org/",
+   "start": "2027-08-25",
+   "end": "2027-08-27",
+   "dateText": "August 25-27, 2027",
+   "place": "Vilnius, Lithuania",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Regular full research papers. The 5 May 2027 notification publishes a date only; its clock time 23:59:59 and timezone AoE are repository defaults.)",
+     "date": "2027-03-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-peds-2027",
+   "dateText": "",
+   "short": "PEDS 2027",
+   "name": "IEEE International Conference on Power Electronic Devices and Systems",
+   "link": "https://peds-ieee.org/",
+   "start": "2027-08-25",
+   "end": "2027-08-27",
+   "place": "Singapore",
+   "departments": [
+    "eee",
+    "ece"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-03-31"
+    },
+    {
+     "label": "Late news",
+     "date": "2027-05-01"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://peds-ieee.org/"
+  },
+  {
+   "id": "ccf-apweb27",
+   "short": "APWeb-WAIM 2027",
+   "name": "APWeb-WAIM joint international conference on Web and Big Data",
+   "link": "https://conferences.sigappfr.org/apweb2027/",
+   "start": "2027-08-29",
+   "end": "2027-08-31",
+   "dateText": "August 29-31, 2027",
+   "place": "Guiyang, China / Online",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-03-09"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-05-14"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-interspeech27",
+   "short": "InterSpeech 2027",
+   "name": "Conference of the International Speech Communication Association",
+   "link": "https://interspeech2027.org/",
+   "start": "2027-08-29",
+   "end": "2027-09-02",
+   "dateText": "August 29 - September 2, 2027",
+   "place": "São Paulo, Brazil",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC.)",
+     "date": "2027-02-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ecmlpkdd2027",
+   "short": "ECML-PKDD 2027",
+   "name": "European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases",
+   "link": "https://ecmlpkdd.org/2027/",
+   "start": "2027-08-30",
+   "end": "2027-09-03",
+   "dateText": "August 30 - September 3, 2027",
+   "place": "Eindhoven, The Netherlands",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research track)",
+     "date": "2027-03-05"
+    },
+    {
+     "label": "Paper (Research track)",
+     "date": "2027-03-12"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-epe27",
+   "short": "EPE ECCE Europe 2027",
+   "name": "European Conference on Power Electronics and Applications",
+   "link": "https://www.ecce-europe.org/",
+   "start": "2027-08-30",
+   "end": "2027-09-03",
+   "dateText": "August 30 - September 3, 2027",
+   "place": "Aachen, Germany",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-eusipco27",
+   "short": "EUSIPCO 2027",
+   "name": "European Signal Processing Conference",
+   "link": "https://eusipco2027.de/",
+   "start": "2027-08-30",
+   "end": "2027-09-03",
+   "dateText": "August 30 - September 3, 2027",
+   "place": "Darmstadt, Germany",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-06"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-upec27",
+   "short": "UPEC 2027",
+   "name": "International Universities Power Engineering Conference",
+   "link": "https://cyprusconferences.org/upec2027/",
+   "start": "2027-08-31",
+   "end": "2027-09-03",
+   "dateText": "August 31 - September 3, 2027",
+   "place": "Larnaca, Cyprus",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper submission",
+     "date": "2027-04-30"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-intellisys27",
+   "short": "IntelliSys 2027",
+   "name": "Intelligent Systems Conference",
+   "link": "https://saiconference.com/IntelliSys",
+   "start": "2027-09-02",
+   "end": "2027-09-03",
+   "dateText": "September 2-3, 2027",
+   "place": "Amsterdam, Netherlands",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Round 1)",
+     "date": "2026-11-01"
+    },
+    {
+     "label": "Paper (Round 2)",
+     "date": "2027-01-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-powertech27",
+   "short": "PowerTech 2027",
+   "name": "IEEE PES PowerTech Conference",
+   "link": "https://powertech2027.com/",
+   "start": "2027-09-05",
+   "end": "2027-09-09",
+   "dateText": "September 5-9, 2027",
+   "place": "Bruges, Belgium",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Full paper submission",
+     "date": "2027-02-28"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-ches27",
+   "short": "CHES 2027",
+   "name": "International Conference on Cryptographic Hardware and Embedded Systems",
+   "link": "https://ches.iacr.org/2027/",
+   "start": "2027-09-06",
+   "end": "2027-09-09",
+   "dateText": "September 6 - 9, 2027",
+   "place": "Cancún, Mexico",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Schedule for TCHES Volume 2027/1)",
+     "date": "2026-07-15"
+    },
+    {
+     "label": "Paper (Schedule for TCHES Volume 2027/2)",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "Paper (Schedule for TCHES Volume 2027/3)",
+     "date": "2027-01-15"
+    },
+    {
+     "label": "Paper (Schedule for TCHES Volume 2027/4)",
+     "date": "2027-04-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-concur27",
+   "short": "CONCUR 2027",
+   "name": "International Conference on Concurrency Theory",
+   "link": "https://www.cs.vu.nl/~wanf/profactivities.html",
+   "start": "2027-09-06",
+   "end": "2027-09-10",
+   "dateText": "September 6-10, 2027",
+   "place": "Lucca, Italy",
+   "departments": [
+    "cse",
+    "maths"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icsme27",
+   "short": "ICSME 2027",
+   "name": "International Conference on Software Maintenance and Evolution",
+   "link": "https://conf.researchr.org/home/icsme-2027",
+   "start": "2027-09-07",
+   "end": "2027-09-11",
+   "dateText": "September 7-11, 2027",
+   "place": "Toronto, Canada",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Research Papers Track)",
+     "date": "2027-02-19"
+    },
+    {
+     "label": "Paper (Research Papers Track)",
+     "date": "2027-02-26"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-issta27",
+   "short": "ISSTA 2027",
+   "name": "ACM SIGSOFT International Symposium on Software Testing and Analysis",
+   "link": "https://conf.researchr.org/home/issta-2027",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "dateText": "September 7-10, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-01-08"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-01-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-csfw27",
+   "short": "CSFW 2027",
+   "name": "IEEE Computer Security Foundations Symposium",
+   "link": "https://www.ieee-security.org/TC/CSF2027/",
+   "start": "2027-09-13",
+   "end": "2027-09-17",
+   "dateText": "September 13-17, 2027",
+   "place": "Tokyo, Japan",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Summer)",
+     "date": "2026-08-03"
+    },
+    {
+     "label": "Paper (Fall)",
+     "date": "2026-10-15"
+    },
+    {
+     "label": "Paper (Winter)",
+     "date": "2027-01-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-esorics27",
+   "short": "ESORICS 2027",
+   "name": "European Symposium on Research in Computer Security",
+   "link": "https://www.esorics2027.org/",
+   "start": "2027-09-13",
+   "end": "2027-09-15",
+   "dateText": "September 13-15, 2027",
+   "place": "Vienna, Austria",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Winter)",
+     "date": "2027-01-08"
+    },
+    {
+     "label": "Paper (Spring)",
+     "date": "2027-04-20"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ijcb2027",
+   "short": "IJCB 2027",
+   "name": "International Joint Conference on Biometrics",
+   "link": "https://ijcb2027.ieee-biometrics.org/",
+   "start": "2027-09-13",
+   "end": "2027-09-17",
+   "dateText": "September 13-17, 2027",
+   "place": "Foz do Iguaçu, Brazil",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-04-09"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-clef27",
+   "short": "CLEF 2027",
+   "name": "Conference and Labs of the Evaluation Forum",
+   "link": "https://clef2027.clef-initiative.eu/",
+   "start": "2027-09-14",
+   "end": "2027-09-17",
+   "dateText": "September 14-17, 2027",
+   "place": "Bucharest, Romania",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-eem27",
+   "short": "EEM 2027",
+   "name": "International Conference on the European Energy Market",
+   "link": "https://eem27.de/",
+   "start": "2027-09-14",
+   "end": "2027-09-17",
+   "dateText": "September 14-17, 2027",
+   "place": "Dresden, Germany",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Extended abstract submission",
+     "date": "2027-02-28"
+    },
+    {
+     "label": "Full paper submission",
+     "date": "2027-05-30"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-isgt-asia27",
+   "short": "ISGT Asia 2027",
+   "name": "IEEE PES Innovative Smart Grid Technologies Conference Asia",
+   "link": "https://www.isgt-asia-2027.org/",
+   "start": "2027-09-15",
+   "end": "2027-09-17",
+   "dateText": "September 15-17, 2027",
+   "place": "Bangkok, Thailand",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper submission deadline",
+     "date": "2027-03-31"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-mobilehci27",
+   "short": "MobileHCI 2027",
+   "name": "ACM International Conference on Mobile Human-Computer Interaction",
+   "link": "https://mobilehci.acm.org/2027/",
+   "start": "2027-09-20",
+   "end": "2027-09-23",
+   "dateText": "September 20-23, 2027",
+   "place": "Limassol, Cyprus",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-02-10"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-krd27",
+   "short": "KR 2027",
+   "name": "International Conference on Principles of Knowledge Representation and Reasoning",
+   "link": "https://kr.org/KR2027/",
+   "start": "2027-09-21",
+   "end": "2027-09-24",
+   "dateText": "September 21-24, 2027",
+   "place": "Buenos Aires, Argentina",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Main track; author response period: June 15-18, 2027)",
+     "date": "2027-04-23"
+    },
+    {
+     "label": "Paper (Main track; author response period: June 15-18, 2027)",
+     "date": "2027-04-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icfp27",
+   "short": "ICFP 2027",
+   "name": "International Conference on Function Programming",
+   "link": "https://icfp27.sigplan.org/",
+   "start": "2027-09-26",
+   "end": "2027-10-01",
+   "dateText": "September 26 - October 1, 2027",
+   "place": "Nijmegen, Netherlands",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iros27",
+   "short": "IROS 2027",
+   "name": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+   "link": "https://2027.ieee-iros.org/",
+   "start": "2027-09-27",
+   "end": "2027-10-01",
+   "dateText": "September 27 - October 1, 2027",
+   "place": "Florence, Italy",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds",
+    "mech",
+    "ece"
+   ],
+   "rank": "CCF C, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Paper submission deadline: March 1, 2027; exact cutoff time and timezone not specified on the official IEEE RAS event page)",
+     "date": "2027-03-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-miccai27",
+   "short": "MICCAI 2027",
+   "name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+   "link": "https://conferences.miccai.org/2027/en/",
+   "start": "2027-09-28",
+   "end": "2027-09-30",
+   "dateText": "September 28-30, 2027",
+   "place": "Auckland, New Zealand",
+   "departments": [
+    "cse",
+    "it",
+    "ds",
+    "biotech",
+    "medicine"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-02-11"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-02-25"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-futuregrid27",
+   "short": "FutureGrid (GreenTech) 2027",
+   "name": "IEEE FutureGrid Conference and Expo (formerly IEEE Green Technologies Conference)",
+   "link": "https://ieeegreentech.org/",
+   "start": "2027-10-03",
+   "end": "2027-10-06",
+   "dateText": "October 3-6, 2027",
+   "place": "Denver, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-ubicomp27",
+   "short": "UbiComp/ISWC 2027",
+   "name": "ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+   "link": "https://sigchi.org/events/ubicomp-2027/",
+   "start": "2027-10-03",
+   "end": "2027-10-07",
+   "dateText": "October 3-7, 2027",
+   "place": "Seoul, Republic of Korea",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ecai27",
+   "short": "ECAI 2027",
+   "name": "European Conference on Artificial Intelligence",
+   "link": "https://ecai2027.org/",
+   "start": "2027-10-04",
+   "end": "2027-10-07",
+   "dateText": "October 4-7, 2027",
+   "place": "Athens, Greece",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Main track; phase 1 notification June 11; author response June 26-30.)",
+     "date": "2027-04-26"
+    },
+    {
+     "label": "Paper (Main track; phase 1 notification June 11; author response June 26-30.)",
+     "date": "2027-04-30"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icpr27",
+   "short": "ICPR 2027",
+   "name": "International Conference on Pattern Recognition",
+   "link": "https://www.icpr2027.com/",
+   "start": "2027-10-04",
+   "end": "2027-10-15",
+   "dateText": "October 4-6 and 14-15, 2027",
+   "place": "Online",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Abstract (All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified))",
+     "date": "2027-03-01"
+    },
+    {
+     "label": "Paper (All dates tentative; March 1 is paper registration; author rebuttal May 17 (provisional, cutoff unspecified))",
+     "date": "2027-03-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-isec-2027",
+   "dateText": "",
+   "short": "ISEC 2027",
+   "name": "International Structural Engineering and Construction Conference",
+   "link": "https://www.isec-society.org/ISEC_2027/callforpapers.php",
+   "start": "2027-10-04",
+   "end": "2027-10-08",
+   "place": "Pomona, California, USA",
+   "departments": [
+    "civil"
+   ],
+   "deadlines": [],
+   "note": "The site lists abstract submission as ongoing, with no closing date.",
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://www.isec-society.org/ISEC_2027/callforpapers.php"
+  },
+  {
+   "id": "ccf-iccv27",
+   "short": "ICCV 2027",
+   "name": "IEEE International Conference on Computer Vision",
+   "link": "https://iccv.thecvf.com/Conferences/2027",
+   "start": "2027-10-05",
+   "end": "2027-10-07",
+   "dateText": "October 5-7, 2027",
+   "place": "Hong Kong, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-04"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-03-11"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-pg27",
+   "short": "PG 2027",
+   "name": "Pacific Graphics, The Pacific Conference on Computer Graphics and Applications",
+   "link": "https://pacificgraphics2027.github.io/",
+   "start": "2027-10-10",
+   "end": "2027-10-13",
+   "dateText": "October 10-13, 2027",
+   "place": "Hong Kong, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ccs27",
+   "short": "CCS 2027",
+   "name": "ACM Conference on Computer and Communications Security",
+   "link": "https://www.sigsac.org/ccs/CCS2027/",
+   "start": "2027-10-11",
+   "end": "2027-10-15",
+   "dateText": "October 11-15, 2027",
+   "place": "Atlanta, USA",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Cycle 1)",
+     "date": "2027-01-11"
+    },
+    {
+     "label": "Paper (Cycle 1)",
+     "date": "2027-01-15"
+    },
+    {
+     "label": "Abstract (Cycle 2)",
+     "date": "2027-04-12"
+    },
+    {
+     "label": "Paper (Cycle 2)",
+     "date": "2027-04-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ismar2027",
+   "short": "ISMAR 2027",
+   "name": "International Symposium on Mixed and Augmented Reality",
+   "link": "https://www.ieeeismar.net/2027/",
+   "start": "2027-10-11",
+   "end": "2027-10-15",
+   "dateText": "October 11-15, 2027",
+   "place": "Kobe, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-oopsla27",
+   "short": "OOPSLA 2027",
+   "name": "Conference on Object-Oriented Programming Systems, Languages, and Applications",
+   "link": "https://2027.splashcon.org/track/splashoopsla2027",
+   "start": "2027-10-13",
+   "end": "2027-10-15",
+   "dateText": "October 13-15, 2027",
+   "place": "Prague, Czechia",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Submission Deadline Round 1)",
+     "date": "2026-10-14"
+    },
+    {
+     "label": "Paper (Submission Deadline Round 2)",
+     "date": "2027-04-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ftc27",
+   "short": "FTC 2027",
+   "name": "Future Technologies Conference",
+   "link": "https://saiconference.com/FTC",
+   "start": "2027-10-14",
+   "end": "2027-10-15",
+   "dateText": "October 14-15, 2027",
+   "place": "Nice, France",
+   "departments": [
+    "cse",
+    "it",
+    "ds"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper (Round 1)",
+     "date": "2027-01-15"
+    },
+    {
+     "label": "Paper (Round 2)",
+     "date": "2027-02-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-prcv27",
+   "short": "PRCV 2027",
+   "name": "Chinese Conference on Pattern Recognition and Computer Vision",
+   "link": "https://www.prcv.cn/",
+   "start": "2027-10-15",
+   "end": "2027-10-17",
+   "dateText": "October 15-17, 2027",
+   "place": "Dunhuang, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-06-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-securecomm27",
+   "short": "SecureComm 2027",
+   "name": "International Conference on Security and Privacy in Communication Networks",
+   "link": "https://securecomm.eai-conferences.org/2027/",
+   "start": "2027-10-15",
+   "end": "2027-10-18",
+   "dateText": "October 15-18, 2027",
+   "place": "Hefei, China",
+   "departments": [
+    "cse",
+    "cyber",
+    "it"
+   ],
+   "rank": "CCF C, CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (Full Paper Submission deadline (Cycle 1))",
+     "date": "2027-02-01"
+    },
+    {
+     "label": "Paper (Full Paper Submission deadline (Cycle 2))",
+     "date": "2027-04-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-cscw27",
+   "short": "CSCW 2027",
+   "name": "ACM Conference on Computer Supported Cooperative Work and Social Computing",
+   "link": "https://cscw.acm.org/2027/",
+   "start": "2027-10-16",
+   "end": "2027-10-20",
+   "dateText": "October 16-20, 2027",
+   "place": "Philadelphia, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fm27",
+   "short": "FM 2027",
+   "name": "International Symposium on Formal Methods",
+   "link": "https://www.fmeurope.org/feature/upcoming_conferences/",
+   "start": "2027-10-18",
+   "end": "2027-10-22",
+   "dateText": "October 18-22, 2027",
+   "place": "Athens, Greece",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mobicom27",
+   "short": "MobiCom 2027",
+   "name": "ACM Annual International Conference On Mobile Computing And Networking",
+   "link": "https://www.sigmobile.org/mobicom/2027/",
+   "start": "2027-10-18",
+   "end": "2027-10-22",
+   "dateText": "Oct 18-22, 2027",
+   "place": "TBD",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Summer Deadlines)",
+     "date": "2026-08-26"
+    },
+    {
+     "label": "Paper (Summer Deadlines)",
+     "date": "2026-09-02"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-issre27",
+   "short": "ISSRE 2027",
+   "name": "International Symposium on Software Reliability Engineering",
+   "link": "https://conf.researchr.org/home/issre-2027",
+   "start": "2027-10-19",
+   "end": "2027-10-22",
+   "dateText": "October 19-22, 2027",
+   "place": "Taipa, Macao SAR, China",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-ase27",
+   "short": "ASE 2027",
+   "name": "International Conference on Automated Software Engineering",
+   "link": "https://conf.researchr.org/home/ase-2027",
+   "start": "2027-10-24",
+   "end": "2027-10-28",
+   "dateText": "October 24-28, 2027",
+   "place": "El Paso, Texas, USA",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27.)",
+     "date": "2027-03-04"
+    },
+    {
+     "label": "Paper (Early rejection May 19. Initial notification June 10. Major revision due July 8 with final notification July 27.)",
+     "date": "2027-03-10"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-iswc27",
+   "short": "ISWC 2027",
+   "name": "International Semantic Web Conference",
+   "link": "https://iswc2027.semanticweb.org/",
+   "start": "2027-10-24",
+   "end": "2027-10-28",
+   "dateText": "October 24-28, 2027",
+   "place": "Montevideo, Uruguay",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-imc27",
+   "short": "IMC 2027",
+   "name": "ACM Internet Measurement Conference",
+   "link": "https://conferences.sigcomm.org/imc/2027/",
+   "start": "2027-10-25",
+   "end": "2027-10-29",
+   "dateText": "Oct 25-29, 2027",
+   "place": "Atlanta, GA, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Cycle 1; rebuttal period January 26-February 2, 2027)",
+     "date": "2026-11-10"
+    },
+    {
+     "label": "Paper (Cycle 1; rebuttal period January 26-February 2, 2027)",
+     "date": "2026-11-17"
+    },
+    {
+     "label": "Abstract (Cycle 2)",
+     "date": "2027-03-31"
+    },
+    {
+     "label": "Paper (Cycle 2)",
+     "date": "2027-04-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-uist2027",
+   "short": "UIST 2027",
+   "name": "ACM Symposium on User Interface Software and Technology",
+   "link": "https://uist.acm.org/2027/",
+   "start": "2027-10-27",
+   "end": "2027-10-29",
+   "dateText": "October 27-29, 2027",
+   "place": "VIECON - Vienna Congress & Convention Center, Vienna, Austria",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-31"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-rpg-china27",
+   "short": "RPG 2027",
+   "name": "IET International Conference on Renewable Power Generation and Future Power Systems",
+   "link": "https://renewablepower.theiet.org/rpg-china-2027",
+   "start": "2027-10-29",
+   "end": "2027-10-31",
+   "dateText": "October 29-31, 2027",
+   "place": "Shanghai, China",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract submission",
+     "date": "2027-03-15"
+    },
+    {
+     "label": "Submission of full papers",
+     "date": "2027-05-17"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "extra-imece-2027",
+   "dateText": "",
+   "short": "IMECE 2027",
+   "name": "ASME International Mechanical Engineering Congress and Exposition",
+   "link": "https://event.asme.org/IMECE",
+   "start": "2027-10-31",
+   "end": "2027-11-04",
+   "place": "Orlando, Florida, USA",
+   "departments": [
+    "mech"
+   ],
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-02"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-27"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://event.asme.org/IMECE"
+  },
+  {
+   "id": "ccf-vis27",
+   "short": "IEEE VIS 2027",
+   "name": "IEEE Visualization Conference",
+   "link": "https://ieeevis.org/year/2027/welcome/",
+   "start": "2027-11-07",
+   "end": "2027-11-12",
+   "dateText": "November 7-12, 2027",
+   "place": "Chicago, Illinois, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-21"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-03-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-mm27",
+   "short": "ACM MM 2027",
+   "name": "ACM International Conference on Multimedia",
+   "link": "https://2027.acmmm.org/",
+   "start": "2027-11-08",
+   "end": "2027-11-12",
+   "dateText": "November 8-12, 2027",
+   "place": "Hong Kong SAR, China",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cigre-bangkok27",
+   "short": "CIGRE Symposium 2027",
+   "name": "CIGRE International Symposium",
+   "link": "https://www.cigre.org/event/symposium/2027/TH/bangkok/call-for-papers-cigre-symposium-2027",
+   "start": "2027-11-08",
+   "end": "2027-11-12",
+   "dateText": "November 8-12, 2027",
+   "place": "Bangkok, Thailand",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Synopsis upload",
+     "date": "2027-01-11"
+    },
+    {
+     "label": "Full paper upload",
+     "date": "2027-07-25"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-sc27",
+   "short": "SC 2027",
+   "name": "International Conference for High Performance Computing, Networking, Storage, and Analysis",
+   "link": "https://sc27.supercomputing.org/",
+   "start": "2027-11-14",
+   "end": "2027-11-19",
+   "dateText": "November 14-19, 2027",
+   "place": "Denver, Colorado, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-25"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-04-01"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icdm2027",
+   "short": "ICDM 2027",
+   "name": "IEEE International Conference on Data Mining",
+   "link": "https://icdm2027-website.onrender.com/",
+   "start": "2027-11-15",
+   "end": "2027-11-18",
+   "dateText": "November 15-18, 2027",
+   "place": "Brisbane, Australia",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Paper (Full papers; dates are tentative and subject to change)",
+     "date": "2027-06-06"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icip27",
+   "short": "ICIP 2027",
+   "name": "The IEEE International Conference on Image Processing",
+   "link": "https://2027.ieeeicip.org/",
+   "start": "2027-11-29",
+   "end": "2027-12-03",
+   "dateText": "November 29-December 3, 2027",
+   "place": "Singapore",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF C, CORE B",
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-03-31"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-siggrapha27",
+   "short": "ACM SIGGRAPH ASIA 2027",
+   "name": "ACM SIGGRAPH Annual Conference in Asia",
+   "link": "https://asia.siggraph.org/2026/about-the-event/siggraph-asia-2027/",
+   "start": "2027-11-30",
+   "end": "2027-12-03",
+   "dateText": "November 30 - December 3, 2027",
+   "place": "Tokyo International Forum, Tokyo, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CORE A*",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-conext27",
+   "short": "CoNEXT 2027",
+   "name": "International Conference on Emerging Networking Experiments and Technologies",
+   "link": "https://conferences.sigcomm.org/co-next/2027/#!/home",
+   "start": "2027-12-06",
+   "end": "2027-12-09",
+   "dateText": "December 6-9, 2027 (To be confirmed)",
+   "place": "Rio de Janeiro, Brazil",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (December Cycle)",
+     "date": "2026-11-27"
+    },
+    {
+     "label": "Paper (December Cycle)",
+     "date": "2026-12-04"
+    },
+    {
+     "label": "Abstract (June Cycle)",
+     "date": "2027-05-28"
+    },
+    {
+     "label": "Paper (June Cycle)",
+     "date": "2027-06-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-middleware27",
+   "short": "Middleware 2027",
+   "name": "International Middleware Conference",
+   "link": "https://middleware-conf.github.io/2027/",
+   "start": "2027-12-13",
+   "end": "2027-12-17",
+   "dateText": "December 13-17, 2027",
+   "place": "Kyoto, Japan",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract (Winter cycle)",
+     "date": "2026-11-27"
+    },
+    {
+     "label": "Paper (Winter cycle)",
+     "date": "2026-12-04"
+    },
+    {
+     "label": "Abstract (Summer cycle)",
+     "date": "2027-05-28"
+    },
+    {
+     "label": "Paper (Summer cycle)",
+     "date": "2027-06-04"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cdc27",
+   "short": "CDC 2027",
+   "name": "IEEE Conference on Decision and Control",
+   "link": "https://cdc2027.ieeecss.org/",
+   "start": "2027-12-14",
+   "end": "2027-12-17",
+   "dateText": "December 14-17, 2027",
+   "place": "Lisbon, Portugal",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "Initial submissions (L-CSS + CDC)",
+     "date": "2027-03-17"
+    },
+    {
+     "label": "Initial submissions (CDC only)",
+     "date": "2027-03-31"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-icmla27",
+   "short": "ICMLA 2027",
+   "name": "International Conference on Machine Learning and Applications",
+   "link": "https://www.icmla-conference.org/icmla27/",
+   "start": "2027-12-14",
+   "end": "2027-12-16",
+   "dateText": "December 14-16, 2027",
+   "place": "University of Miami, Coral Gables Campus, Miami, Florida, USA",
+   "departments": [
+    "cse",
+    "aiml",
+    "ds"
+   ],
+   "rank": "CORE C",
+   "deadlines": [
+    {
+     "label": "Paper (Main Conference Papers DDL.)",
+     "date": "2027-05-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-fast28",
+   "short": "FAST 2028",
+   "name": "USENIX Conference on File and Storage Technologies",
+   "link": "https://www.usenix.org/conference/fast28",
+   "start": "2028-02-28",
+   "end": "2028-03-01",
+   "dateText": "February 28-March 1, 2028",
+   "place": "Seattle, WA, USA",
+   "departments": [
+    "cse",
+    "ece"
+   ],
+   "rank": "CCF A, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (Spring deadline; USENIX preliminary CFP)",
+     "date": "2027-03-16"
+    },
+    {
+     "label": "Paper (Fall deadline; USENIX preliminary CFP)",
+     "date": "2027-09-07"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-dpsp-global28",
+   "short": "DPSP 2028",
+   "name": "IET International Conference on Developments in Power System Protection",
+   "link": "https://dpsp.theiet.org/2028-global",
+   "start": "2028-03-27",
+   "end": "2028-03-30",
+   "dateText": "March 27-30, 2028",
+   "place": "London, United Kingdom",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-pes-td28",
+   "short": "IEEE PES T&D 2028",
+   "name": "IEEE PES Transmission and Distribution Conference and Exposition",
+   "link": "https://ieeet-d.org/",
+   "start": "2028-04-24",
+   "end": "2028-04-27",
+   "dateText": "April 24-27, 2028",
+   "place": "Atlanta, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-nsdi28",
+   "short": "NSDI 2028",
+   "name": "USENIX Symposium on Networked Systems Design and Implementation",
+   "link": "https://www.usenix.org/conferences/byname/178",
+   "start": "2028-05-09",
+   "end": "2028-05-11",
+   "dateText": "May 9-11, 2028",
+   "place": "Santa Clara, CA, USA",
+   "departments": [
+    "cse",
+    "ece",
+    "it",
+    "cyber"
+   ],
+   "rank": "CCF A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-icassp28",
+   "short": "ICASSP 2028",
+   "name": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+   "link": "https://2028.ieeeicassp.org/",
+   "start": "2028-05-28",
+   "end": "2028-06-02",
+   "dateText": "May 28-June 2, 2028",
+   "place": "Tokyo, Japan",
+   "departments": [
+    "cse",
+    "aiml",
+    "ece"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-acc28",
+   "short": "ACC 2028",
+   "name": "American Control Conference",
+   "link": "https://acc2028.a2c2.org/",
+   "start": "2028-05-31",
+   "end": "2028-06-02",
+   "dateText": "May 31-June 2, 2028",
+   "place": "San Francisco, USA",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [
+    {
+     "label": "L-CSS submission",
+     "date": "2027-09-10"
+    },
+    {
+     "label": "ACC manuscript submission",
+     "date": "2027-09-24"
+    }
+   ],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-pods28",
+   "short": "PODS 2028",
+   "name": "ACM Symposium on Principles of Database Systems",
+   "link": "https://2028.sigmod.org/calls/pods-research/",
+   "start": "2028-06-17",
+   "end": "2028-06-23",
+   "dateText": "June 17-23, 2028",
+   "place": "Seoul, South Korea",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (First Submission Cycle)",
+     "date": "2027-05-26"
+    },
+    {
+     "label": "Paper (First Submission Cycle)",
+     "date": "2027-06-02"
+    },
+    {
+     "label": "Abstract (Second Submission Cycle)",
+     "date": "2027-12-01"
+    },
+    {
+     "label": "Paper (Second Submission Cycle)",
+     "date": "2027-12-08"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-sigmod28",
+   "short": "SIGMOD 2028",
+   "name": "ACM Conference on Management of Data",
+   "link": "https://2028.sigmod.org/",
+   "start": "2028-06-17",
+   "end": "2028-06-23",
+   "dateText": "June 17-23, 2028",
+   "place": "Seoul, South Korea",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF A, CORE A*",
+   "deadlines": [
+    {
+     "label": "Abstract (round 1)",
+     "date": "2027-01-10"
+    },
+    {
+     "label": "Paper (round 1)",
+     "date": "2027-01-17"
+    },
+    {
+     "label": "Abstract (round 2)",
+     "date": "2027-04-10"
+    },
+    {
+     "label": "Paper (round 2)",
+     "date": "2027-04-17"
+    },
+    {
+     "label": "Abstract (round 3)",
+     "date": "2027-07-10"
+    },
+    {
+     "label": "Paper (round 3)",
+     "date": "2027-07-17"
+    },
+    {
+     "label": "Abstract (round 4)",
+     "date": "2027-10-10"
+    },
+    {
+     "label": "Paper (round 4)",
+     "date": "2027-10-17"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-miccai28",
+   "short": "MICCAI 2028",
+   "name": "International Conference on Medical Image Computing and Computer Assisted Intervention",
+   "link": "https://conferences.miccai.org/2028/en/",
+   "start": "2028-10-16",
+   "end": "2028-10-20",
+   "dateText": "Oct 16-20, 2028",
+   "place": "São Paulo, Brazil",
+   "departments": [
+    "cse",
+    "it",
+    "ds",
+    "biotech",
+    "medicine"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-cigre-session28",
+   "short": "CIGRE Session 2028",
+   "name": "CIGRE Paris Session",
+   "link": "https://session.cigre.org/",
+   "start": null,
+   "end": null,
+   "dateText": "2028, dates to be announced",
+   "place": "Paris, France",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-eeeic27",
+   "short": "EEEIC 2027",
+   "name": "IEEE International Conference on Environment and Electrical Engineering",
+   "link": "https://www.eeeic.net/",
+   "start": null,
+   "end": null,
+   "dateText": "2027, dates to be announced",
+   "place": "",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-iaee-european27",
+   "short": "IAEE European 2027",
+   "name": "IAEE European Conference",
+   "link": "https://iaee.org/",
+   "start": null,
+   "end": null,
+   "dateText": "2027, dates to be announced",
+   "place": "Madrid, Spain",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-icwsm2027",
+   "short": "ICWSM 2027",
+   "name": "The International AAAI Conference on Web and Social Media",
+   "link": "https://www.icwsm.org/2027/",
+   "start": null,
+   "end": null,
+   "dateText": "TBD",
+   "place": "Edinburgh, Scotland",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Paper (1st Full-paper Deadline)",
+     "date": "2026-05-15"
+    },
+    {
+     "label": "Paper (2nd Full-paper Deadline)",
+     "date": "2026-09-15"
+    },
+    {
+     "label": "Paper (3rd Full-paper Deadline)",
+     "date": "2027-01-15"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-idc26",
+   "short": "IDC 2026",
+   "name": "ACM Interaction Design and Children Conference",
+   "link": "https://idc.acm.org/2026/",
+   "start": null,
+   "end": null,
+   "dateText": "TBD",
+   "place": "Brighton, UK",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF C",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2026-01-21"
+    },
+    {
+     "label": "Paper",
+     "date": "2026-01-28"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "extra-idetc-cie-2027",
+   "dateText": "August 2027",
+   "short": "IDETC-CIE 2027",
+   "name": "ASME International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
+   "link": "https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-2027-Call-for-Papers.pdf",
+   "start": null,
+   "end": null,
+   "place": "Not stated in the call for papers",
+   "departments": [
+    "mech"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-02-22"
+    },
+    {
+     "label": "Presentation only",
+     "date": "2027-03-22"
+    }
+   ],
+   "source": "Checked by hand on 2026-12-23",
+   "sourceUrl": "https://event.asme.org/Events/media/library/resources/idetc-cie/IDETC-2027-Call-for-Papers.pdf"
+  },
+  {
+   "id": "power-isgt-latam27",
+   "short": "ISGT Latin America 2027",
+   "name": "IEEE PES Innovative Smart Grid Technologies Conference Latin America",
+   "link": "https://www.ieee-isgt-latam.org/",
+   "start": null,
+   "end": null,
+   "dateText": "2027, dates to be announced",
+   "place": "",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "ccf-models27",
+   "short": "MoDELS 2027",
+   "name": "International Conference on Model Driven Engineering Languages and Systems",
+   "link": "https://conf.researchr.org/home/models-2027",
+   "start": null,
+   "end": null,
+   "dateText": "TBD",
+   "place": "Budapest, Hungary",
+   "departments": [
+    "cse",
+    "it"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [
+    {
+     "label": "Abstract",
+     "date": "2027-03-12"
+    },
+    {
+     "label": "Paper",
+     "date": "2027-03-19"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "power-pmaps28",
+   "short": "PMAPS 2028",
+   "name": "International Conference on Probabilistic Methods Applied to Power Systems",
+   "link": "https://pmaps2026.utah.edu/",
+   "start": null,
+   "end": null,
+   "dateText": "2028, dates to be announced",
+   "place": "",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  },
+  {
+   "id": "power-powerafrica27",
+   "short": "PowerAfrica 2027",
+   "name": "IEEE PES/IAS PowerAfrica Conference",
+   "link": "https://ieee-powerafrica.org/",
+   "start": null,
+   "end": null,
+   "dateText": "2027, dates to be announced",
+   "place": "",
+   "departments": [
+    "eee"
+   ],
+   "deadlines": [],
+   "source": "Power System Deadlines",
+   "sourceUrl": "https://github.com/langestefan/powersystem-deadlines"
+  }
+ ]
+}

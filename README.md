@@ -16,7 +16,16 @@ Every push to `main` publishes again. A daily run also refreshes the conference 
 
 ## Use it
 
-Each person adds their own Anthropic API key under **Settings** in the app, and Anthropic bills that account. Create a key at [platform.claude.com](https://platform.claude.com/settings/keys). The key is kept in that person's browser and sent only to Anthropic. Never commit a key to this repository.
+Each person uses their own AI, chosen under **Choose your AI** in the app:
+
+| Choice | How it works | Cost |
+|---|---|---|
+| **My own AI chat** | Copy the instructions into ChatGPT, Gemini, Claude, Copilot or any other chat, attach the files it names, and paste the answer back | Whatever the person's chat already costs |
+| **Claude, OpenAI, Gemini or OpenRouter key** | Automatic | Billed by that company to the key's owner. A chat subscription usually doesn't include it |
+
+A key is kept in that person's browser and sent only to the company it belongs to. Added files are kept in the browser too, until the person chooses **Start over**. Never commit a key to this repository.
+
+Google may use what is sent on its free allowance to improve its products, and some AI chats learn from conversations unless that is turned off. Check this before sharing unpublished results.
 
 ## What the checks do
 
@@ -36,7 +45,7 @@ References come from Crossref, so each one is a real publication. The checks can
 | [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) (MIT) | Computing, AI, networks, security, some electronics |
 | [Power System Deadlines](https://github.com/langestefan/powersystem-deadlines) (MIT) | Electrical and power engineering |
 | [`data/extra-conferences.yml`](data/extra-conferences.yml) | Added by hand. Edit this file to add your own |
-| **Search the web for more** in the app | Any department, using your API key |
+| **Search the web for more** in the app | Any department, using your own AI |
 
 ## Work on the code
 
@@ -49,7 +58,7 @@ npm test               # unit tests
 npm run conferences    # refresh the conference list
 
 npx playwright install chromium
-npm run build && npm run test:browser   # full walk-through with canned Claude answers
+npm run build && npm run test:browser   # full walk-through with canned AI answers
 ```
 
-Prompts and Claude requests are in `src/lib/claude.ts`, checks in `src/lib/checks.ts`, and file exports in `src/lib/export.ts`.
+Prompts are in `src/lib/prompts.ts` and are written once for every AI. `src/lib/ai` has one small file per company, and `providers.ts` there lists the models offered by default. Checks are in `src/lib/checks.ts` and file exports in `src/lib/export.ts`.

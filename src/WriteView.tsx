@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Details, Material, Plan, Reference } from "./lib/types";
 import { MAX_TOTAL_BYTES, PAPER_TYPES, RESULT_TYPES, readFile } from "./lib/files";
-import { explainError, makePlan, reviseArticle, writeArticle, type Connection } from "./lib/claude";
+import { explainError, wasCancelled, type Connection } from "./lib/ai";
+import { makePlan, reviseArticle, writeArticle } from "./lib/prompts";
+import { loadFiles, saveFiles } from "./lib/store";
 import { findReferences, formatReference, numberCitations } from "./lib/references";
 import { checkArticle, type Flag } from "./lib/checks";
 import { toHtml } from "./lib/markdown";
@@ -35,6 +37,11 @@ export function WriteView({ connection, openSettings }: { connection: Connection
     try { localStorage.setItem(SAVED, JSON.stringify({ details, plan, title, references, article } satisfies Saved)); } catch { /* storage is full or blocked: the draft still works until the tab closes */ }
   }, [details, plan, title, references, article]);
 
+  // Wait for the saved files before saving, so an empty start never overwrites them.
+  const [restored, setRestored] = useState(false);
+  useEffect(() => { loadFiles().then((f) => { if (f) { setBase((b) => b ?? f.base); setResults((r) => (r.length ? r : f.results)); } setRestored(true); }); }, []);
+  useEffect(() => { if (restored) saveFiles({ base, results }); }, [restored, base, results]);
+
   const set = <K extends keyof Details>(key: K, value: Details[K]) => setDetails((d) => ({ ...d, [key]: value }));
 
   async function add(files: File[], into: "base" | "results") {
@@ -55,12 +62,12 @@ export function WriteView({ connection, openSettings }: { connection: Connection
     const controller = (abort.current = new AbortController());
     setBusy(kind); setError(""); setNotice("");
     try { await work(connection, controller.signal); }
-    catch (e) { if (!controller.signal.aborted) setError(explainError(e)); }
+    catch (e) { if (!wasCancelled(e, controller.signal)) setError(explainError(e)); }
     finally { setBusy(null); setStreaming(""); }
   }
 
   const planIt = () => task("plan", async (c, signal) => {
-    const next = await makePlan(c, base!, results, details, signal);
+    const next = await makePlan(c, base!, results, details, { signal });
     setPlan(next); setTitle(next.title_options[0] ?? "");
     const found = await findReferences(next, signal);
     setReferences(found.references);
@@ -99,7 +106,7 @@ export function WriteView({ connection, openSettings }: { connection: Connection
             <label>Length<select value={details.words} onChange={(e) => set("words", Number(e.target.value))}>{[2500, 4000, 6000, 8000].map((w) => <option key={w} value={w}>{w.toLocaleString("en")} words</option>)}</select></label>
           </div>
           <button className={plan ? "" : "primary"} disabled={!ready || !!busy} onClick={planIt}>{plan ? "Make the plan again" : "Make a plan"}</button>
-          {!ready && <p className="hint">{plan && !base ? "Files aren't kept when the page closes. Add them again to continue." : "Add a base paper and at least one results file to continue."}</p>}
+          {!ready && <p className="hint">{plan && !base ? "Add your files again to continue." : "Add a base paper and at least one results file to continue."}</p>}
         </Step>
 
         {plan && (
@@ -122,7 +129,7 @@ export function WriteView({ connection, openSettings }: { connection: Connection
       <section className="desk" aria-label="Article">
         {error && <p className="alert" role="alert">{error}</p>}
         {notice && <p className="notice" role="status">{notice}</p>}
-        {busy && <p className="working" role="status"><span className="pulse" />{busy === "plan" ? "Reading your files and looking up related papers. This can take a few minutes." : streaming ? `Writing, ${streaming.split(/\s+/).length.toLocaleString("en")} words so far` : "Reading your files before writing"}<button className="quiet" onClick={() => abort.current?.abort()}>Stop</button></p>}
+        {busy && <p className="working" role="status"><span className="pulse" />{busy === "plan" ? connection?.provider === "chat" ? "Making the plan and looking up related papers" : "Reading your files and looking up related papers. This can take a few minutes." : streaming ? `Writing, ${streaming.split(/\s+/).length.toLocaleString("en")} words so far` : connection?.provider === "chat" ? "Waiting for the article from your AI chat" : "Reading your files before writing"}<button className="quiet" onClick={() => abort.current?.abort()}>Stop</button></p>}
         {shown ? <Sheet key={busy ? "live" : "done"} article={shown} live={!!busy} setArticle={setArticle} references={references} results={results} base={base} details={details} plan={plan} canRevise={ready} onRevise={reviseIt} onError={setError} /> : !busy && <Blank />}
       </section>
     </main>
@@ -155,7 +162,7 @@ function Blank() {
       <h1>Your article will be written here</h1>
       <p>Add the base paper and your results on the left. You check a plan first, then the full draft is written from it.</p>
       <p>The draft uses only the numbers in your files. Anything it can't find is left as a marked gap for you to fill, and every number, citation and borrowed phrase is checked against your files before you download it.</p>
-      <p className="hint">Your files are sent to Anthropic to write the draft, and to no one else. Paper titles are looked up in Crossref.</p>
+      <p className="hint">You use your own AI: a chat such as ChatGPT, Gemini or Claude, or an API key. Your files go only to the one you choose, and are kept on this device until you start over. Paper titles are looked up in Crossref.</p>
     </article>
   );
 }

@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Conference } from "./lib/types";
 import { DEPARTMENTS, departmentName } from "./lib/departments";
-import { explainError, searchConferences, type Connection } from "./lib/claude";
+import { explainError, wasCancelled, type Connection } from "./lib/ai";
+import { searchConferences } from "./lib/prompts";
 import { filterConferences, formatDates, formatDay, nextDeadline } from "./lib/conferences";
 
 const today = () => new Date().toLocaleDateString("en-CA");
@@ -29,7 +30,7 @@ export function ConferencesView({ connection, openSettings }: { connection: Conn
       const rows = await searchConferences(connection, department, query, place, controller.signal);
       setFound((old) => [...rows, ...old.filter((o) => !rows.some((r) => r.id === o.id))]);
       setSearched(true);
-    } catch (e) { if (!controller.signal.aborted) setError(explainError(e)); }
+    } catch (e) { if (!wasCancelled(e, controller.signal)) setError(explainError(e)); }
     finally { setSearching(null); }
   }
 
@@ -45,7 +46,7 @@ export function ConferencesView({ connection, openSettings }: { connection: Conn
         <p>{data && <>{shown.length} {shown.length === 1 ? "conference" : "conferences"}. List updated {formatDay(data.updated)}. </>}Confirm dates on the conference's own site before you plan around them.</p>
         {searching ? <button onClick={() => searching.abort()}>Stop searching</button> : <button onClick={searchWeb}>Search the web for more</button>}
       </div>
-      {searching && <p className="working" role="status"><span className="pulse" />Searching the web for {departmentName(department)} conferences. This can take a few minutes.</p>}
+      {searching && <p className="working" role="status"><span className="pulse" />{connection?.provider === "chat" ? "Waiting for the list from your AI chat" : `Searching the web for ${departmentName(department)} conferences. This can take a few minutes.`}</p>}
       {error && <p className="alert" role="alert">{error}</p>}
       {failed && <p className="alert" role="alert">The conference list couldn't be loaded. Reload the page to try again.</p>}
       {searched && !found.some((f) => f.departments.includes(department)) && <p className="notice" role="status">The web search found nothing new. Try a different topic or place.</p>}

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { checkArticle, sharedPassages, untracedNumbers } from "../src/lib/checks";
 import { formatReference, numberCitations } from "../src/lib/references";
-import { toConferences } from "../src/lib/claude";
+import { readArticle, readPlan, toConferences } from "../src/lib/prompts";
 import { filterConferences, formatDates } from "../src/lib/conferences";
 import { toLatex, toMarkdown } from "../src/lib/export";
 import type { Conference, Reference } from "../src/lib/types";
@@ -92,5 +92,21 @@ describe("conference list", () => {
     const out = toConferences([row, { ...row, link: "javascript:alert(1)" }, { ...row, start: "2025-03-01" }], "civil", "2026-12-23");
     expect(out).toHaveLength(1);
     expect(out[0]).toMatchObject({ deadlines: [], end: null, note: "Organised by IEEE." });
+  });
+});
+
+describe("answers pasted from a chat", () => {
+  const plan = { title_options: ["T"], base_paper: { title: "B", year: 2023 }, sections: [{ heading: "Introduction", points: ["p"] }] };
+  it("reads JSON with or without a code block and fills in what is missing", () => {
+    for (const s of [JSON.stringify(plan), `Sure!\n\`\`\`json\n${JSON.stringify(plan)}\n\`\`\`\nAnything else?`]) {
+      expect(readPlan(s)).toMatchObject({ title_options: ["T"], base_paper: { title: "B", year: "2023", authors: [] }, findings: [] });
+    }
+  });
+  it.each(["", "I can't do that.", '{"title_options": ["T"', "{}"])("rejects %j with an explanation", (s) => expect(() => readPlan(s)).toThrow(/complete answer|full plan/));
+  it("joins an article split over several code blocks, the last one unclosed", () => {
+    expect(readArticle("```markdown\n# T\n\n## A\n\nOne.\n```\ncontinue\n```markdown\n## B\n\nTwo.")).toBe("# T\n\n## A\n\nOne.\n\n## B\n\nTwo.");
+  });
+  it("accepts an article without a code block and drops the greeting", () => {
+    expect(readArticle("Here it is:\n\n# T\n\n## A\n\nOne.")).toBe("# T\n\n## A\n\nOne.");
   });
 });

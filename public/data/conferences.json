@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "conferences": [
   {
    "id": "ccf-ispa26",
@@ -4974,7 +4974,7 @@
    "deadlines": [
     {
      "label": "Paper",
-     "date": "2026-12-30"
+     "date": "2027-01-10"
     }
    ],
    "source": "ccf-deadlines",

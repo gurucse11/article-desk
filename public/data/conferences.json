@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "conferences": [
   {
    "id": "ccf-ispa26",
@@ -1669,8 +1669,8 @@
    "name": "European Conference on Computer Systems",
    "link": "https://2027.eurosys.org/",
    "start": "2027-04-19",
-   "end": "2027-04-23",
-   "dateText": "April 19-23, 2027",
+   "end": "2027-04-22",
+   "dateText": "April 19-22, 2027",
    "place": "Rabat, Morocco",
    "departments": [
     "cse",
@@ -6308,6 +6308,30 @@
    "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
   },
   {
+   "id": "ccf-clef27",
+   "short": "CLEF 2027",
+   "name": "Conference and Labs of the Evaluation Forum",
+   "link": "https://clef2027.clef-initiative.eu/",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "dateText": "September 7-10, 2027",
+   "place": "Bucharest, Romania",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "deadlines": [
+    {
+     "label": "Paper",
+     "date": "2027-05-18"
+    }
+   ],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
    "id": "ccf-icsme27",
    "short": "ICSME 2027",
    "name": "International Conference on Software Maintenance and Evolution",
@@ -6442,25 +6466,6 @@
      "date": "2027-04-09"
     }
    ],
-   "source": "ccf-deadlines",
-   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
-  },
-  {
-   "id": "ccf-clef27",
-   "short": "CLEF 2027",
-   "name": "Conference and Labs of the Evaluation Forum",
-   "link": "https://clef2027.clef-initiative.eu/",
-   "start": "2027-09-14",
-   "end": "2027-09-17",
-   "dateText": "September 14-17, 2027",
-   "place": "Bucharest, Romania",
-   "departments": [
-    "cse",
-    "ds",
-    "it",
-    "aiml"
-   ],
-   "deadlines": [],
    "source": "ccf-deadlines",
    "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
   },
@@ -7025,6 +7030,26 @@
    "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
   },
   {
+   "id": "ccf-er27",
+   "short": "ER 2027",
+   "name": "International Conference on Conceptual Modeling",
+   "link": "https://er2027.dsi.uminho.pt/",
+   "start": "2027-10-19",
+   "end": "2027-10-22",
+   "dateText": "October 19-22, 2027",
+   "place": "Guimarães, Portugal",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF C",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
    "id": "ccf-issre27",
    "short": "ISSRE 2027",
    "name": "International Symposium on Software Reliability Engineering",
@@ -7202,6 +7227,46 @@
    ],
    "source": "Checked by hand on 2026-12-23",
    "sourceUrl": "https://event.asme.org/IMECE"
+  },
+  {
+   "id": "ccf-cikm27",
+   "short": "CIKM 2027",
+   "name": "ACM International Conference on Information and Knowledge Management",
+   "link": "https://cikm2027.org/",
+   "start": "2027-11-01",
+   "end": "2027-11-05",
+   "dateText": "November 1-5, 2027",
+   "place": "International Convention Centre Sydney, Sydney, Australia",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE A",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
+  },
+  {
+   "id": "ccf-wise27",
+   "short": "WISE 2027",
+   "name": "International Conference on Web Information Systems Engineering",
+   "link": "https://www.wise-conferences.org/2027/index.html",
+   "start": "2027-11-01",
+   "end": "2027-11-05",
+   "dateText": "November 1-5, 2027",
+   "place": "Hangzhou, China",
+   "departments": [
+    "cse",
+    "ds",
+    "it",
+    "aiml"
+   ],
+   "rank": "CCF B, CORE B",
+   "deadlines": [],
+   "source": "ccf-deadlines",
+   "sourceUrl": "https://github.com/ccfddl/ccf-deadlines"
   },
   {
    "id": "ccf-vis27",
